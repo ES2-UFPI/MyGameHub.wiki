@@ -1,4 +1,4 @@
-![Logo MyGameHub](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/LogoPrincipal.png)
+![Logo MyGameHub](src/images/LogoPrincipal.png)
 
 O MyGameHub é uma combinação de "Game" e "Hub", que significa um lugar que oferece vários produtos ou serviços ao mesmo tempo. Assim, o produto tem como objetivo reunir diferentes aplicações relacionadas a jogos na mesma plataforma.
 

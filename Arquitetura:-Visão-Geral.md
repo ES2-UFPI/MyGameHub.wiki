@@ -1,9 +1,9 @@
 # Visão Geral
 ## Arquitetura em Camadas do _MyGameHub_
 
+![Representação da Arquitetura de camadas](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/ArquiteturaDeCamadas.png)
 
-
-O sistema _MyGameHub_ segue um padrão arquitetural em camadas. No caso do _MyGameHub_, três camadas principais foram adotadas: Visualização, Lógica e Dados.
+> O sistema _MyGameHub_ segue um padrão arquitetural em camadas. No caso do _MyGameHub_, três camadas principais foram adotadas: Visualização, Lógica e Dados.
 
 ### Camada de Visualização:
 Esta camada é construída utilizando o **Streamlit** e representa a interface com a qual os usuários do _MyGameHub_ interagem. Ela é responsável por:

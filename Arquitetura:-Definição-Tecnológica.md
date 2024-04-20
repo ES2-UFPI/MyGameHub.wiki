@@ -6,7 +6,7 @@ A interface de usuário é construída com o **Streamlit**, um framework poderos
 
 Para a implementação do sistema de recomendação, o **MyGameHub** utiliza o modelo desenvolvido pela Google **BERT** (Bidirectional Encoder Representations from Transformers) através da biblioteca transformers da Hugging Face, que oferece uma maneira prática de transformar descrições de jogos em embeddings e calcular similaridades.
 
-O componente de chatbot é impulsionado pelo framework **Langchain**, que é especializado em incorporar modelos de linguagem avançados para criar experiências de conversação ricas e naturais.
+O componente de chatbot é impulsionado pelo framework **Langchain**, que é uma nova ferramenta especializada em incorporar modelos de linguagem avançados, como o **GPT-4**, para criar experiências de conversação ricas e naturais. Com ele, é possível a criação de sistemas conversacionais robustos que incluem memória conversacional, permitindo que o chatbot acompanhe e faça referência a aspectos de conversas anteriores. Além disso, a integração com a tecnologia de Retriever-Answer Generator (RAG) possibilita que o chatbot busque informações relevantes de um grande conjunto de dados para fornecer respostas informativas e precisas, ampliando a profundidade e relevância das interações.
 
 Em termos de armazenamento de dados, o **PostgreSQL** foi escolhido por sua robustez e confiabilidade como sistema de banco de dados relacional. A interação com o banco de dados é mediada pelo **SQLAlchemy**, um ORM e toolkit SQL que proporciona uma interface eficiente para o PostgreSQL.
 

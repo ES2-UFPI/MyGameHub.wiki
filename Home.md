@@ -1,4 +1,4 @@
-![Logo MyGameHub](https://github.com/kauasampa/imgs-wiki/blob/main/MyGameHub-removebg-preview.png)
+![Logo MyGameHub](https://github.com/kauasampa/imgs-wiki/blob/main/WhatsApp_Image_2024-04-20_at_5.58.49_PM-removebg-preview.png)
 
 # Equipe:
 * [Kauã Sampaio de Farias](https://github.com/kauasampa)

@@ -1,4 +1,4 @@
-![Logo MyGameHub](src/images/logo.png)
+![Logo MyGameHub](https://github.com/ES2-UFPI/MyGameHub/tree/master/src/images/logo.png)
 
 # Equipe:
 * [Kauã Sampaio de Farias](https://github.com/kauasampa)

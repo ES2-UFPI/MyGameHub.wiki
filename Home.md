@@ -1,6 +1,6 @@
 ![Logo MyGameHub](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/logo.png)
 
-# MyGameHub: O Epicentro do Universo Gamer
+# MyGameHub: Seu Portal Definitivo para o Mundo dos Jogos
 
 Descubra o MyGameHub, mais do que uma plataforma — um universo onde todas as facetas do mundo dos jogos convergem. Como um verdadeiro hub, o MyGameHub é o destino definitivo para entusiastas de games que buscam uma experiência imersiva e integrada. Aqui, você não só encontra jogos, mas também se envolve com análises profundas, recomendações personalizadas, notícias atualizadas e interações dinâmicas através de um chatbot inteligente. MyGameHub é o ponto de encontro para explorar, discutir e mergulhar na cultura dos jogos, tudo em um só lugar vibrante e pulsante. Venha fazer parte dessa revolução gamer e transforme a maneira como você joga, aprende e se conecta com o universo dos jogos!
 

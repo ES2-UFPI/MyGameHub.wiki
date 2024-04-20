@@ -1,6 +1,6 @@
 # Definição Tecnológica do MyGameHub
 
-O MyGameHub é um projeto que utiliza Python como a linguagem de programação primária, aproveitando sua sintaxe clara e suporte a múltiplas bibliotecas voltadas para desenvolvimento web, processamento de dados, e machine learning.
+O MyGameHub é um projeto que utiliza *Python* como a linguagem de programação primária, aproveitando sua sintaxe clara e suporte a múltiplas bibliotecas voltadas para desenvolvimento web, processamento de dados, e machine learning.
 
 A interface de usuário é construída com o Streamlit, um framework poderoso e eficiente para criar aplicativos web de forma rápida e com menos código. Streamlit é projetado para aplicações de análise de dados e machine learning em Python, permitindo que os desenvolvedores criem aplicativos interativos com facilidade.
 

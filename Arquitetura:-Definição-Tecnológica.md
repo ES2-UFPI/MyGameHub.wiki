@@ -8,6 +8,8 @@ Para a implementação do sistema de recomendação, o **MyGameHub** utiliza o m
 
 O componente de chatbot é impulsionado pelo framework **Langchain**, que é uma nova ferramenta especializada em incorporar modelos de linguagem avançados, como o **GPT-4**, para criar experiências de conversação ricas e naturais. Com ele, é possível a criação de sistemas conversacionais robustos que incluem memória conversacional, permitindo que o chatbot acompanhe e faça referência a aspectos de conversas anteriores. Além disso, a integração com a tecnologia de Retriever-Answer Generator (RAG) possibilita que o chatbot busque informações relevantes de um grande conjunto de dados para fornecer respostas informativas e precisas, ampliando a profundidade e relevância das interações.
 
+Ademais, o projeto utiliza o **LangSmith**, uma ferramenta capaz de monitorar, avaliar e depurar aplicativos com LLMs, incluindo a capacidade de rastrear automaticamente todas as chamadas de modelo para detectar erros, analisar custos e testar o desempenho em diversas configurações de modelo. Essa visibilidade visa a capacitar aplicativos mais robustos e econômicos.
+
 Em termos de armazenamento de dados, o **PostgreSQL** foi escolhido por sua robustez e confiabilidade como sistema de banco de dados relacional. A interação com o banco de dados é mediada pelo **SQLAlchemy**, um ORM e toolkit SQL que proporciona uma interface eficiente para o PostgreSQL.
 
 O gerenciamento de estado é tratado no backend, com recursos oferecidos pelo Streamlit. A ferramenta também permite o uso de recursos de **caching** para otimizar o processamento de dados, mantendo os dados e informações entre as execuções do aplicativo.

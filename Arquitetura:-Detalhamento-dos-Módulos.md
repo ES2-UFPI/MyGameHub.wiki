@@ -29,3 +29,12 @@ A seleção desses padrões de design foi baseada em uma análise criteriosa das
 ### Diagrama Geral
 
 Conforme explicado na página da Visão Geral, a aplicação é dividida em três camadas principais: Camada de Visualização, Camada da Lógica e Camada de Dados. No diagrama acima a Camada da Lógica encontra-se na parte direita, envolta por uma elipse amarela, enquanto que a Camada de Dados é representada pela classe de cor laranja, na parte esquerda se encontra a Camada de Visualização.
+
+### Diagrama da Camada Lógica
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/4f510b1e-c7d3-40e8-82da-bd4bf23b03c2)
+
+A camada lógica é composta por cinco unidades: UserLogic, GameLogic, AssistantLogic, NewsLogic e ReviewLogic. Cada uma delas implementa todas as funções associadas aos casos de uso que se encontram dentro de sua instância. UserLogic implementa funcionalidades relacionadas ao usuário e a criação/exibição de seu perfil. GameLogic está relacionada aos jogos que são cobertos pela plataforma, que são disponíveis para serem avaliados, avaliação essa que por sua vez é instanciada pela classe ReviewLogic. Por fim a AssistantLogic refletem operações típicas de um chatbot de assistência, que se propõe a conversar e interagir com um usuário.
+
+### Diagrama da Camada de Visualização
+
+

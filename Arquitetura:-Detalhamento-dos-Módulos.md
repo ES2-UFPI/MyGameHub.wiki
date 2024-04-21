@@ -59,22 +59,21 @@ A adoção do padrão MVC no MyGameHub nos permite não só uma organização l�
 - **Cliente** (Interface do Usuário)
 Descrição: O módulo Cliente no MyGameHub é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados, visualização de recomendações de jogos, notícias, e interações com o chatbot.
 Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interfaces de usuário em Python, com integração direta de elementos de machine learning e processamento de dados.
-Padrões de Projeto Utilizados: Observer, para atualizar a interface de usuário conforme o estado dos dados muda, facilitando a reatividade da aplicação.
 
 - **Camada de Lógica** (Serviços de Backend)
 **Descrição**: Esta camada encapsula a lógica de negócios do MyGameHub, incluindo a gestão das operações de autenticação, processamento de recomendações de jogos, análise de reviews, e geração de respostas pelo chatbot.
+
 Submódulos:
 - Autenticação: Gerencia o registro e o login dos usuários.
-- Recomendação de Jogos: Utiliza algoritmos baseados em BERT para analisar e recomendar jogos.
+- Recomendação de Jogos: Utiliza algoritmos baseado na arquitetura de transformadores como o BERT para analisar os embeddings das descrições e recomendar jogos com base na similaridade entre elas.
 - Análise de Reviews: Aplica técnicas de análise de sentimentos para interpretar as opiniões dos usuários sobre os jogos.
-- Chatbot com IA: Emprega o framework Langchain para fornecer respostas baseadas em IA às perguntas dos usuários.
+- Chatbot com IA: Emprega o framework Langchain para codificar a estrutura do chatbot com memória conversacional. Nesse sentido, fornece
+respostas coerentes às perguntas dos usuários.
 - Tecnologias: Python, bibliotecas de IA como transformers e sistemas de análise de sentimentos.
-- Padrões de Projeto Utilizados: MVC, para organizar a API em modelos, visualizações e controladores, assegurando que as responsabilidades se mantenham bem definidas e separadas.
 
 - **Banco de Dados**
 Descrição: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
 Tecnologia: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
-Padrões de Projeto Utilizados: Repository, para abstrair a lógica de acesso aos dados e facilitar operações como consultas e persistência de dados.
 
 - **Conclusão**
 Cada módulo no MyGameHub é projetado para ser altamente coeso e minimamente acoplado aos outros, permitindo que desenvolvimentos, atualizações e manutenção possam ser realizados de forma eficiente e com mínimo impacto nas outras partes do sistema. A escolha de padrões de projeto e tecnologias reflete o compromisso do MyGameHub com a qualidade, a performance e a escalabilidade da plataforma.

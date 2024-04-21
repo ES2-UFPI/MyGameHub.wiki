@@ -18,6 +18,34 @@ Os módulos não se comunicam diretamente entre si, porém partes do mesmo módu
 
 Na arquitetura da aplicação, os módulos da camada Lógica representam as classes de dados mais significativas. Cada módulo gerencia a lógica inerente à sua classe de dados correspondente. Esses módulos integram uma estrutura lógica abrangente, cuja função é encaminhar as operações e verificações necessárias para os módulos apropriados. Após a execução dessas tarefas, a estrutura se encarrega de facilitar a comunicação entre a camada de Lógica e as outras camadas, seja a de Visualização ou a de Dados, além de coletar os resultados oriundos dos diversos módulos.
 
+Na camada lógica do MyGameHub, temos uma série de componentes críticos que trabalham juntos para processar a lógica de negócios central da plataforma. Cada componente possui responsabilidades específicas:
+
+- Usuário:
+Gerencia todas as operações relacionadas aos usuários, incluindo autenticação, registro, manutenção de perfis e preferências do usuário.
+Integra-se com o sistema de autenticação e autorização para garantir que os acessos e atividades sejam seguros e conforme as permissões do usuário.
+
+- Jogos:
+Este módulo cuida de todos os dados e operações associados aos jogos no MyGameHub, incluindo catálogo de jogos, metadados, estados de jogos e histórico de interações do usuário com os jogos.
+Inclui funcionalidades como a busca e filtro de jogos, além de manter as informações de jogos atualizadas e acessíveis.
+
+- Avaliações:
+Responsável por coletar, armazenar e processar avaliações de jogos feitas pelos usuários.
+Aplica técnicas de processamento de linguagem natural para análise de sentimentos e agregação de feedback de usuário, contribuindo para os sistemas de classificação e recomendação.
+
+- Notícias:
+Conecta-se a APIs externas para trazer as últimas notícias do mundo dos jogos.
+Filtra e distribui notícias relevantes e atualizações aos usuários com base em seus interesses e comportamento de navegação.
+
+- Assistente:
+Incorpora o chatbot do MyGameHub, proporcionando assistência interativa e respostas a consultas dos usuários em tempo real.
+Utiliza modelos de IA Generativa como o GPT-4 e técnicas de processamento de linguagem natural. Ademais, é possível o acompanhamento de métricas e custo com auxílio da ferramenta LangSmith. Essa visibilidade visa a capacitar aplicativos mais robustos e econômicos.
+
+O módulo API é o ponto central de comunicação para os componentes da lógica, facilitando o acesso e o fluxo de dados entre a camada de lógica e as demais camadas do sistema. Ele atua como uma interface que abstrai a complexidade das operações de backend, proporcionando uma maneira padronizada e segura para a camada de visualização interagir com a lógica de negócios.
+
+O LangSmith é um recurso adicional que melhora a capacidade do Assistente, oferecendo funcionalidades avançadas de processamento de linguagem natural para otimizar a comunicação do chatbot e torná-la mais natural e eficiente.
+
+Esta camada lógica é projetada para ser altamente modular, permitindo escalabilidade e facilitando a manutenção e a expansão futura da plataforma MyGameHub.
+
 ## Camada de Dados 
 
 **Descrição Geral**:

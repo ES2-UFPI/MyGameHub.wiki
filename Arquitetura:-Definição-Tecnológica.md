@@ -21,3 +21,8 @@ A qualidade do código é assegurada por ferramentas como **Flake8** e **Black**
 O **Streamlit Sharing** oferece uma solução integrada para deployment, reduzindo a complexidade e acelerando o processo de levar a aplicação do ambiente de desenvolvimento para a produção, simplificando a publicação de atualizações e facilitando o acesso dos usuários ao MyGameHub.
 
 <img align="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img align="center" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" />
+<img align="center" alt="html5" src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white"/>
+![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+<img align="center" alt="html5" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>

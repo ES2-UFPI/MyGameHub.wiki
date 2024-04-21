@@ -1,5 +1,7 @@
 # Diagrama de Implantação do MyGameHub
 
+![Diagram de implantação](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/Diagrama%20de%20Implanta%C3%A7%C3%A3o.png)
+
 - **Cliente** (Dispositivo do Usuário):
 Aplicação Web Streamlit: Serve como a interface do usuário, construída com Streamlit e acessível via navegadores web ou mobile. Os usuários interagem com o MyGameHub para explorar jogos, ler reviews e conversar com o chatbot. A comunicação com o servidor é realizada através de HTTPS para assegurar a segurança dos dados.
 

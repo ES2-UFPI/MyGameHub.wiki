@@ -36,5 +36,11 @@ Conforme explicado na página da Visão Geral, a aplicação é dividida em trê
 A camada lógica é composta por cinco unidades: UserLogic, GameLogic, AssistantLogic, NewsLogic e ReviewLogic. Cada uma delas implementa todas as funções associadas aos casos de uso que se encontram dentro de sua instância. UserLogic implementa funcionalidades relacionadas ao usuário e a criação/exibição de seu perfil. GameLogic está relacionada aos jogos que são cobertos pela plataforma, que são disponíveis para serem avaliados, avaliação essa que por sua vez é instanciada pela classe ReviewLogic. Por fim a AssistantLogic refletem operações típicas de um chatbot de assistência, que se propõe a conversar e interagir com um usuário.
 
 ### Diagrama da Camada de Visualização
+A camada de visualização possui três componentes principais: Navegação, Contas e Jogos. Ela é implementada por meio do framework Streamlit. Existem também certos componentes que não pertencem a uma parte específica, pois são comuns a todas elas. Os atributos presentes nas classes dos diagramas abaixo representam os props do componentes para que isso se aplica.
 
+### Visualização principal
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/c53c6b4b-c677-4c22-8df2-102183257570)
 
+A barra principal, que fica no topo da página, fornece um meio para o usuário navegar facilmente por todo o site. Por meio dessa barra é possível acessar os principais componentes da aplicação, como a busca, chatbot, aba de notícias e acessar as notificações do sistema.
+
+###Navegação

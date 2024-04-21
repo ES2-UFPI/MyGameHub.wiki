@@ -12,3 +12,20 @@ O módulo Contas é subdividido nas partes Perfil, Avaliações e Favoritos. A p
 O módulo Jogos é subdividido em Descrição, Lista de Desejos, Reviews e Recomendações. A parte de Descrição exibe informações dos jogos, como gênero, sinopse, preço e requisitos mínimos. A lista de desejos constitui uma página relativa aos jogos que ainda não foram jogados pelo usuário e que são de seu interesse. As Reviews e Recomendações são uma parte que não constituem uma página completa e que contam com as avaliações já feitas do jogo, além das recomendações de outros jogos baseadas nessas avaliações.
 
 Os módulos não se comunicam diretamente entre si, porém partes do mesmo módulo podem interagir umas com as outras sem um intermediário. A comunicação entre módulos diferentes, caso necessário, se dá pelo intermédio da Visualização Principal
+
+## Camada Lógica
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/3ac0267a-4083-4a76-a2ea-689ffba4df97)
+
+Na arquitetura da aplicação, os módulos da camada Lógica representam as classes de dados mais significativas. Cada módulo gerencia a lógica inerente à sua classe de dados correspondente. Esses módulos integram uma estrutura lógica abrangente, cuja função é encaminhar as operações e verificações necessárias para os módulos apropriados. Após a execução dessas tarefas, a estrutura se encarrega de facilitar a comunicação entre a camada de Lógica e as outras camadas, seja a de Visualização ou a de Dados, além de coletar os resultados oriundos dos diversos módulos.
+
+## Padrões de Projeto
+O padrão Facade é empregado para abstrair a complexidade envolvida nas requisições à API de notícias, fornecendo uma interface simplificada em detrimento do uso direto das bibliotecas de requisições HTTP. Este padrão encapsula a lógica de várias chamadas de API em uma única classe, oferecendo uma interface coesa e simplificada para o acesso às funcionalidades providas pela API.
+
+Adicionalmente, o padrão Singleton é utilizado para controlar a conexão com a API de notícias. Com este padrão, assegura-se que uma única instância do objeto de conexão seja criada e reutilizada por toda a aplicação, estabelecendo um ponto de acesso único para todas as operações de requisição. Tal abordagem não só melhora a performance, prevenindo a criação desnecessária de múltiplas instâncias, mas também facilita o gerenciamento de estados e configurações compartilhadas.
+
+A seleção desses padrões de design foi baseada em uma análise criteriosa das exigências particulares do projeto. A integração do Facade promove uma utilização mais clara e direta das capacidades da API de notícias, enquanto que o Singleton garante uma maior consistência nas interações com a referida API. Em conjunto, ambos contribuem significativamente para um código mais estruturado, organizado e eficaz, conforme as diretrizes de boas práticas no desenvolvimento de software.
+
+## Detalhes da Implementação
+### Diagrama Geral
+
+Conforme explicado na página da Visão Geral, a aplicação é dividida em três camadas principais: Camada de Visualização, Camada da Lógica e Camada de Dados. No diagrama acima a Camada da Lógica encontra-se na parte direita, envolta por uma elipse amarela, enquanto que a Camada de Dados é representada pela classe de cor laranja, na parte esquerda se encontra a Camada de Visualização.

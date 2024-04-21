@@ -28,7 +28,9 @@ A seleção desses padrões de design foi baseada em uma análise criteriosa das
 ## Detalhes da Implementação
 ### Diagrama Geral
 
-Conforme explicado na página da Visão Geral, a aplicação é dividida em três camadas principais: Camada de Visualização, Camada da Lógica e Camada de Dados. No diagrama acima a Camada da Lógica encontra-se na parte direita, envolta por uma elipse amarela, enquanto que a Camada de Dados é representada pela classe de cor laranja, na parte esquerda se encontra a Camada de Visualização.
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/cbb86568-ac4b-4038-86ee-71abd1d05128)
+
+Conforme explicado na página da Visão Geral, a aplicação é dividida em duas camadas principais: Camada de Visualização e Camada da Lógica. No diagrama acima a Camada da Lógica encontra-se na parte inferior e na parte superior se encontra a Camada de Visualização.
 
 ### Diagrama da Camada Lógica
 ![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/4f510b1e-c7d3-40e8-82da-bd4bf23b03c2)
@@ -43,4 +45,15 @@ A camada de visualização possui três componentes principais: Navegação, Con
 
 A barra principal, que fica no topo da página, fornece um meio para o usuário navegar facilmente por todo o site. Por meio dessa barra é possível acessar os principais componentes da aplicação, como a busca, chatbot, aba de notícias e acessar as notificações do sistema.
 
-###Navegação
+### Navegação
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/160bd901-fae8-4661-977f-ed33acb8b366)
+
+A parte de Navegação da Visualização conta com 4 componentes principais: HomePage, SearchPage, CategoryPage e RecommendationTab. Todos eles fazem uso do componente GamePreview para exibir as informações principais dos jogos aos usuários.
+
+### Jogos e Contas
+![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/150a5b21-aa33-4342-9aca-4f70741d281f)
+
+
+A área esquerda embarca os componentes da parte de Jogos e a área direita, das Contas. A parte de Jogos tem um componente WishListPage, para a página de lista de desejos, um componente Review, que representa a opinião do usuário sobre o jogo, o componente Recommendation, no qual o sistema fornece recomendações de jogos a partir das reviews do usuário GameInfo, que são a descrição daquele jogo.
+
+A parte das Contas possui os componentes ProfilePage (para o perfil do usuário), ReviewHistoryPage (com um componente-filho ReviewItem) e os componentes LogInPage e SignUpPage.

@@ -53,34 +53,28 @@ O Controlador atua como um intermediário entre o Modelo e a Visão. Ele respond
 A adoção do padrão MVC no MyGameHub nos permite não só uma organização lógica dos componentes mas também facilita a extensibilidade da aplicação. Mudanças em um componente podem ser feitas de maneira independente dos outros, o que é ideal para um ambiente em constante evolução como o do desenvolvimento de jogos e plataformas de recomendação.
 
 ## Detalhes da Implementação
-### Diagrama Geral
 
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/cbb86568-ac4b-4038-86ee-71abd1d05128)
+### Detalhamento dos Módulos do MyGameHub
 
-Conforme explicado na página da Visão Geral, a aplicação é dividida em duas camadas principais: Camada de Visualização e Camada da Lógica. No diagrama acima a Camada da Lógica encontra-se na parte inferior e na parte superior se encontra a Camada de Visualização.
+- **Cliente** (Interface do Usuário)
+Descrição: O módulo Cliente no MyGameHub é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados, visualização de recomendações de jogos, notícias, e interações com o chatbot.
+Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interfaces de usuário em Python, com integração direta de elementos de machine learning e processamento de dados.
+Padrões de Projeto Utilizados: Observer, para atualizar a interface de usuário conforme o estado dos dados muda, facilitando a reatividade da aplicação.
 
-### Diagrama da Camada Lógica
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/4f510b1e-c7d3-40e8-82da-bd4bf23b03c2)
+- **Camada de Lógica** (Serviços de Backend)
+**Descrição**: Esta camada encapsula a lógica de negócios do MyGameHub, incluindo a gestão das operações de autenticação, processamento de recomendações de jogos, análise de reviews, e geração de respostas pelo chatbot.
+Submódulos:
+- Autenticação: Gerencia o registro e o login dos usuários.
+- Recomendação de Jogos: Utiliza algoritmos baseados em BERT para analisar e recomendar jogos.
+- Análise de Reviews: Aplica técnicas de análise de sentimentos para interpretar as opiniões dos usuários sobre os jogos.
+- Chatbot com IA: Emprega o framework Langchain para fornecer respostas baseadas em IA às perguntas dos usuários.
+- Tecnologias: Python, bibliotecas de IA como transformers e sistemas de análise de sentimentos.
+- Padrões de Projeto Utilizados: MVC, para organizar a API em modelos, visualizações e controladores, assegurando que as responsabilidades se mantenham bem definidas e separadas.
 
-A camada lógica é composta por cinco unidades: UserLogic, GameLogic, AssistantLogic, NewsLogic e ReviewLogic. Cada uma delas implementa todas as funções associadas aos casos de uso que se encontram dentro de sua instância. UserLogic implementa funcionalidades relacionadas ao usuário e a criação/exibição de seu perfil. GameLogic está relacionada aos jogos que são cobertos pela plataforma, que são disponíveis para serem avaliados, avaliação essa que por sua vez é instanciada pela classe ReviewLogic. Por fim a AssistantLogic refletem operações típicas de um chatbot de assistência, que se propõe a conversar e interagir com um usuário.
+- **Banco de Dados**
+Descrição: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
+Tecnologia: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
+Padrões de Projeto Utilizados: Repository, para abstrair a lógica de acesso aos dados e facilitar operações como consultas e persistência de dados.
 
-### Diagrama da Camada de Visualização
-A camada de visualização possui três componentes principais: Navegação, Contas e Jogos. Ela é implementada por meio do framework Streamlit. Existem também certos componentes que não pertencem a uma parte específica, pois são comuns a todas elas. Os atributos presentes nas classes dos diagramas abaixo representam os props do componentes para que isso se aplica.
-
-### Visualização principal
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/c53c6b4b-c677-4c22-8df2-102183257570)
-
-A barra principal, que fica no topo da página, fornece um meio para o usuário navegar facilmente por todo o site. Por meio dessa barra é possível acessar os principais componentes da aplicação, como a busca, chatbot, aba de notícias e acessar as notificações do sistema.
-
-### Navegação
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/160bd901-fae8-4661-977f-ed33acb8b366)
-
-A parte de Navegação da Visualização conta com 4 componentes principais: HomePage, SearchPage, CategoryPage e RecommendationTab. Todos eles fazem uso do componente GamePreview para exibir as informações principais dos jogos aos usuários.
-
-### Jogos e Contas
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/150a5b21-aa33-4342-9aca-4f70741d281f)
-
-
-A área esquerda embarca os componentes da parte de Jogos e a área direita, das Contas. A parte de Jogos tem um componente WishListPage, para a página de lista de desejos, um componente Review, que representa a opinião do usuário sobre o jogo, o componente Recommendation, no qual o sistema fornece recomendações de jogos a partir das reviews do usuário GameInfo, que são a descrição daquele jogo.
-
-A parte das Contas possui os componentes ProfilePage (para o perfil do usuário), ReviewHistoryPage (com um componente-filho ReviewItem) e os componentes LogInPage e SignUpPage.
+- **Conclusão**
+Cada módulo no MyGameHub é projetado para ser altamente coeso e minimamente acoplado aos outros, permitindo que desenvolvimentos, atualizações e manutenção possam ser realizados de forma eficiente e com mínimo impacto nas outras partes do sistema. A escolha de padrões de projeto e tecnologias reflete o compromisso do MyGameHub com a qualidade, a performance e a escalabilidade da plataforma.

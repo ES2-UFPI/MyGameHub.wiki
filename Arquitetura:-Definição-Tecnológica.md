@@ -19,3 +19,5 @@ Para deployment e hospedagem, o MyGameHub tira vantagem da hospedagem própria d
 A qualidade do código é assegurada por ferramentas como **Flake8** e **Black**, que ajudam a manter o código limpo e alinhado com as melhores práticas de codificação em Python.
 
 O **Streamlit Sharing** oferece uma solução integrada para deployment, reduzindo a complexidade e acelerando o processo de levar a aplicação do ambiente de desenvolvimento para a produção, simplificando a publicação de atualizações e facilitando o acesso dos usuários ao MyGameHub.
+
+<img align="center" alt="html5" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>

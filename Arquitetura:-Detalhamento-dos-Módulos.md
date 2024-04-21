@@ -14,7 +14,7 @@ O módulo Jogos é subdividido em Descrição, Lista de Desejos, Reviews e Recom
 Os módulos não se comunicam diretamente entre si, porém partes do mesmo módulo podem interagir umas com as outras sem um intermediário. A comunicação entre módulos diferentes, caso necessário, se dá pelo intermédio da Visualização Principal
 
 ## Camada Lógica
-![image](https://github.com/ES2-UFPI/MyGameHub/assets/116290320/3ac0267a-4083-4a76-a2ea-689ffba4df97)
+![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/logica.png)
 
 Na arquitetura da aplicação, os módulos da camada Lógica representam as classes de dados mais significativas. Cada módulo gerencia a lógica inerente à sua classe de dados correspondente. Esses módulos integram uma estrutura lógica abrangente, cuja função é encaminhar as operações e verificações necessárias para os módulos apropriados. Após a execução dessas tarefas, a estrutura se encarrega de facilitar a comunicação entre a camada de Lógica e as outras camadas, seja a de Visualização ou a de Dados, além de coletar os resultados oriundos dos diversos módulos.
 

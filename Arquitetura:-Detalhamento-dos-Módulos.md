@@ -69,30 +69,39 @@ Características: Armazenamento de dados em memória com alta velocidade de aces
 
 ## Padrões de Projeto
 
-No MyGameHub, a separação clara entre as diferentes responsabilidades de nossa aplicação web é crucial para sua escalabilidade e manutenção. Isso é alcançado através da adoção do padrão Modelo-Visão-Controlador (MVC), uma abordagem arquitetural que divide a aplicação em três componentes principais, cada um com um papel distinto:
+No MyGameHub, garantir uma clara separação entre as diferentes responsabilidades de nossa aplicação web é crucial para sua escalabilidade e manutenção. Isso é efetivamente alcançado através da adoção do Padrão Facade, uma abordagem arquitetural que encapsula sistemas complexos em uma interface simplificada, dividindo a aplicação de forma que as interações com sistemas complexos sejam mais gerenciáveis e menos propensas a erros:
 
-- **Modelo** (Model):
-O Modelo gerencia os dados fundamentais e as regras de negócio do sistema. Ele responde às solicitações de informações do Controlador, como dados de usuário, informações de jogos e resultados de análise de reviews, processa essas informações conforme necessário e então envia de volta os dados requeridos. O Modelo é completamente independente da interface do usuário ou da lógica de apresentação, o que permite que as informações possam ser reutilizadas em diferentes contextos e interfaces.
-- **Visão** (View):
-A Visão é a representação visual dos dados, a interface com a qual o usuário interage. No MyGameHub, a Visão é construída utilizando o Streamlit, que oferece uma maneira eficiente e elegante de apresentar dados e interações em uma interface web. A Visão também é responsável por capturar as entradas do usuário e enviá-las ao Controlador para processamento.
-- **Controlador** (Controller):
-O Controlador atua como um intermediário entre o Modelo e a Visão. Ele responde às entradas do usuário, solicitadas através da Visão, manipulando-as e invocando mudanças no Modelo. Após as operações de dados serem concluídas, o Controlador atualiza a Visão para refletir as novas informações ou mudanças de estado. No MyGameHub, o Controlador é essencial para manter a lógica de negócios separada da lógica de apresentação, assegurando que a Visão não contenha lógica que não seja sobre a apresentação, mantendo assim a aplicação organizada e facilitando testes e manutenções.
+- **Facade**:
 
-A adoção do padrão MVC no MyGameHub nos permite não só uma organização lógica dos componentes mas também facilita a extensibilidade da aplicação. Mudanças em um componente podem ser feitas de maneira independente dos outros, o que é ideal para um ambiente em constante evolução como o do desenvolvimento de jogos e plataformas de recomendação.
+A Facade atua como uma interface simplificada para um ou mais sistemas subjacentes complexos, oferecendo um ponto de acesso fácil para a lógica de negócios ou operações do sistema. No MyGameHub, a Facade gerencia as interações entre a interface do usuário e o processamento de dados, como carregamento e análise de dados do jogo, manipulação de modelos de aprendizado de máquina para recomendação de jogos, ou análise de sentimentos de reviews. Esta abordagem permite uma comunicação eficiente e descomplicada entre os componentes de alto nível e os sistemas de backend.
+
+- **Subsistemas**:
+
+Os Subsistemas compreendem as partes complexas do sistema que requerem encapsulamento. No MyGameHub, isso inclui o gerenciamento de base de dados, operações de machine learning, e APIs externas que são integradas para enriquecer a plataforma. Cada subsistema é complexo por si só, mas acessível através da Facade, que abstrai as complexidades e fornece uma forma mais limpa e simples de interagir com esses subsistemas.
+
+- **Interface de Usuário**:
+
+A Interface de Usuário no MyGameHub, construída usando tecnologias como o Streamlit, interage com a Facade em vez de comunicar-se diretamente com os subsistemas. Isso não só facilita a manutenção do código, ao isolar a lógica de interface do usuário das complexidades dos processos de negócios, mas também melhora a experiência do usuário, proporcionando uma interface clara e responsiva.
+
+A adoção do Padrão Facade no MyGameHub facilita a extensibilidade da aplicação. Modificações ou expansões em subsistemas específicos podem ser realizadas com mínima ou nenhuma alteração na lógica de interface do usuário, ideal para um ambiente dinâmico como o desenvolvimento de jogos e plataformas de recomendação. Essa separação clara entre a interface e os processos de backend assegura que a aplicação permaneça organizada e robusta, facilitando tanto testes quanto manutenções futuras.
 
 ## Detalhes da Implementação
 
 ### Detalhamento dos Módulos do MyGameHub
 
 - **Cliente** (Interface do Usuário)
+
 **Descrição**: O módulo Cliente no MyGameHub é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados, visualização de recomendações de jogos, notícias, e interações com o chatbot.
 Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interfaces de usuário em Python, com integração direta de elementos de machine learning e processamento de dados.
 
 - **Camada de Lógica** (Serviços de Backend)
+
 **Descrição**: Esta camada encapsula a lógica de negócios do MyGameHub, incluindo a gestão das operações de autenticação, processamento de recomendações de jogos, análise de reviews, e geração de respostas pelo chatbot.
 
 **Submódulos**:
-- **Autenticação**: Simplesmente gerencia o registro e o login dos usuários.
+- **Autenticação**: O sistema de autenticação do MyGameHub utiliza o Banco de Dados Postgres para registrar e verificar os usuários. Durante o registro, as informações são criptografadas e armazenadas. No login, o sistema verifica as credenciais e, se corretas, permite o acesso do usuário.
+
+![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/autenticacao.png)
 
 - **Recomendação de Jogos**: O sistema de recomendação do MyGameHub é um mecanismo inteligente projetado para personalizar as sugestões de jogos para os usuários. O processo começa com o "Input", que é o título do jogo inserido pelo usuário. A partir desse input, a descrição do jogo selecionado é capturada e passa pelo BERT (Bidirectional Encoder Representations from Transformers), um modelo de processamento de linguagem natural que converte o texto em um vetor numérico de 768 dimensões, chamado de "Embedding". Esse embedding é então comparado com uma base pré-computada de embeddings armazenada em formato pickle, representando a descrição de diferentes jogos, usando a métrica de similaridade de cosseno. Esse método avalia a proximidade semântica entre o embedding do input e cada um dos embeddings na base. Os "Top 4 Embeddings" que apresentarem a maior similaridade são selecionados, representando os jogos mais similares ao input do usuário. Finalmente, esses jogos são apresentados ao usuário como recomendações, permitindo-lhes descobrir novos jogos com base em suas preferências e interesses.
 
@@ -108,7 +117,8 @@ Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interface
 
 - **Tecnologias**: Python, bibliotecas de IA como transformers, Langchain e sistemas de análise de sentimentos.
 
-- **Banco de Dados**:
+- **Banco de Dados**
+
 **Descrição**: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
 **Tecnologia**: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
 

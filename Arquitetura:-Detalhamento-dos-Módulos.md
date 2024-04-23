@@ -92,19 +92,21 @@ Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interface
 **Descrição**: Esta camada encapsula a lógica de negócios do MyGameHub, incluindo a gestão das operações de autenticação, processamento de recomendações de jogos, análise de reviews, e geração de respostas pelo chatbot.
 
 **Submódulos**:
-- **Autenticação**: Gerencia o registro e o login dos usuários.
+- **Autenticação**: Simplesmente gerencia o registro e o login dos usuários.
 
 - **Recomendação de Jogos**: O sistema de recomendação do MyGameHub é um mecanismo inteligente projetado para personalizar as sugestões de jogos para os usuários. O processo começa com o "Input", que é o título do jogo inserido pelo usuário. A partir desse input, a descrição do jogo selecionado é capturada e passa pelo BERT (Bidirectional Encoder Representations from Transformers), um modelo de processamento de linguagem natural que converte o texto em um vetor numérico de 768 dimensões, chamado de "Embedding". Esse embedding é então comparado com uma base pré-computada de embeddings armazenada em formato pickle, representando a descrição de diferentes jogos, usando a métrica de similaridade de cosseno. Esse método avalia a proximidade semântica entre o embedding do input e cada um dos embeddings na base. Os "Top 4 Embeddings" que apresentarem a maior similaridade são selecionados, representando os jogos mais similares ao input do usuário. Finalmente, esses jogos são apresentados ao usuário como recomendações, permitindo-lhes descobrir novos jogos com base em suas preferências e interesses.
 
 ![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/recommendation.png)
 
-- **Análise de Reviews**: Aplica técnicas de análise de sentimentos para interpretar as opiniões dos usuários sobre os jogos.
+- **Análise de Reviews**: A funcionalidade de Análise de Reviews do MyGameHub emprega algoritmos avançados de processamento de linguagem natural para discernir os sentimentos subjacentes nas avaliações postadas pelos usuários. Esta ferramenta sofisticada vasculha as reviews de jogos, examinando nuances e contextos para determinar as percepções e emoções expressas, sejam elas positivas, negativas ou neutras. Com esse entendimento detalhado do sentimento dos usuários, o MyGameHub consegue não apenas aprimorar a precisão das recomendações de jogos, mas também fornecer insights valiosos aos desenvolvedores sobre a recepção de seus jogos, capacitando-os a aperfeiçoar experiências futuras.
+
+![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/sentiment.png)
 
 - **Chatbot com IA**: O assistente virtual do MyGameHub, construído sobre o framework Langchain, exibe um avançado nível de entendimento contextual através do uso do Retriever-Answer Generator (RAG), que acopla a precisão de um motor de busca baseado em "vectorstore" para rápida recuperação de dados relevantes, com a eloquência de um modelo generativo de linguagem. Isso permite ao chatbot não apenas responder com informações precisas extraídas de um repositório de conhecimento vetorial, mas também engajar em diálogos naturais e contínuos, enriquecendo a interatividade e proporcionando uma experiência de usuário excepcionalmente inteligente e fluida. Ademais, ele possui memória conversacional. 
 
 ![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/RAG2.png)
 
-- **Tecnologias**: Python, bibliotecas de IA como transformers e sistemas de análise de sentimentos.
+- **Tecnologias**: Python, bibliotecas de IA como transformers, Langchain e sistemas de análise de sentimentos.
 
 - **Banco de Dados**:
 **Descrição**: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.

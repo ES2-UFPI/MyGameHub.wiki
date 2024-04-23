@@ -71,7 +71,7 @@ Características: Armazenamento de dados em memória com alta velocidade de aces
 
 No MyGameHub, garantir uma clara separação entre as diferentes responsabilidades de nossa aplicação web é crucial para sua escalabilidade e manutenção. Isso é efetivamente alcançado através da adoção do Padrão Facade, uma abordagem arquitetural que encapsula sistemas complexos em uma interface simplificada, dividindo a aplicação de forma que as interações com sistemas complexos sejam mais gerenciáveis e menos propensas a erros:
 
-- **Facade**:
+### **Facade**:
 
 A Facade atua como uma interface simplificada para um ou mais sistemas subjacentes complexos, oferecendo um ponto de acesso fácil para a lógica de negócios ou operações do sistema. No MyGameHub, a Facade gerencia as interações entre a interface do usuário e o processamento de dados, como carregamento e análise de dados do jogo, manipulação de modelos de aprendizado de máquina para recomendação de jogos, ou análise de sentimentos de reviews. Esta abordagem permite uma comunicação eficiente e descomplicada entre os componentes de alto nível e os sistemas de backend.
 

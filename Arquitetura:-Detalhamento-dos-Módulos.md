@@ -85,13 +85,13 @@ A adoção do padrão MVC no MyGameHub nos permite não só uma organização l�
 ### Detalhamento dos Módulos do MyGameHub
 
 - **Cliente** (Interface do Usuário)
-Descrição: O módulo Cliente no MyGameHub é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados, visualização de recomendações de jogos, notícias, e interações com o chatbot.
+**Descrição**: O módulo Cliente no MyGameHub é uma aplicação web desenvolvida com o framework Streamlit, que apresenta uma interface reativa e dinâmica ao usuário. Este módulo é responsável pela apresentação dos dados e pela interação do usuário, incluindo a entrada de dados, visualização de recomendações de jogos, notícias, e interações com o chatbot.
 Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interfaces de usuário em Python, com integração direta de elementos de machine learning e processamento de dados.
 
 - **Camada de Lógica** (Serviços de Backend)
 **Descrição**: Esta camada encapsula a lógica de negócios do MyGameHub, incluindo a gestão das operações de autenticação, processamento de recomendações de jogos, análise de reviews, e geração de respostas pelo chatbot.
 
-Submódulos:
+**Submódulos**:
 - **Autenticação**: Gerencia o registro e o login dos usuários.
 
 - **Recomendação de Jogos**: O sistema de recomendação do MyGameHub é um mecanismo inteligente projetado para personalizar as sugestões de jogos para os usuários. O processo começa com o "Input", que é o título do jogo inserido pelo usuário. A partir desse input, a descrição do jogo selecionado é capturada e passa pelo BERT (Bidirectional Encoder Representations from Transformers), um modelo de processamento de linguagem natural que converte o texto em um vetor numérico de 768 dimensões, chamado de "Embedding". Esse embedding é então comparado com uma base pré-computada de embeddings armazenada em formato pickle, representando a descrição de diferentes jogos, usando a métrica de similaridade de cosseno. Esse método avalia a proximidade semântica entre o embedding do input e cada um dos embeddings na base. Os "Top 4 Embeddings" que apresentarem a maior similaridade são selecionados, representando os jogos mais similares ao input do usuário. Finalmente, esses jogos são apresentados ao usuário como recomendações, permitindo-lhes descobrir novos jogos com base em suas preferências e interesses.
@@ -106,9 +106,9 @@ Submódulos:
 
 - **Tecnologias**: Python, bibliotecas de IA como transformers e sistemas de análise de sentimentos.
 
-- **Banco de Dados**
-Descrição: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
-Tecnologia: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
+- **Banco de Dados**":
+**Descrição**: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
+**Tecnologia**: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
 
 - **Conclusão**
 Cada módulo no MyGameHub é projetado para ser altamente coeso e minimamente acoplado aos outros, permitindo que desenvolvimentos, atualizações e manutenção possam ser realizados de forma eficiente e com mínimo impacto nas outras partes do sistema. A escolha de padrões de projeto e tecnologias reflete o compromisso do MyGameHub com a qualidade, a performance e a escalabilidade da plataforma.

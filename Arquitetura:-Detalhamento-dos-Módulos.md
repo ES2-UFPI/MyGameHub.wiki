@@ -106,9 +106,9 @@ Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interface
 
 - **Tecnologias**: Python, bibliotecas de IA como transformers e sistemas de análise de sentimentos.
 
-- **Banco de Dados**":
+- **Banco de Dados**:
 **Descrição**: Responsável por armazenar todas as informações críticas do sistema, como dados de usuários, detalhes dos jogos, reviews, e logs de interação com o chatbot.
 **Tecnologia**: Utiliza PostgreSQL devido à sua robustez, confiabilidade e suporte a grandes volumes de dados.
 
-- **Conclusão**
+- **Conclusão**:
 Cada módulo no MyGameHub é projetado para ser altamente coeso e minimamente acoplado aos outros, permitindo que desenvolvimentos, atualizações e manutenção possam ser realizados de forma eficiente e com mínimo impacto nas outras partes do sistema. A escolha de padrões de projeto e tecnologias reflete o compromisso do MyGameHub com a qualidade, a performance e a escalabilidade da plataforma.

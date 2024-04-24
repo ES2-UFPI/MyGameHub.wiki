@@ -107,7 +107,7 @@ Tecnologia: Utiliza o Streamlit, que permite a rápida construção de interface
 
 ![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/recommendation.png)
 
-- **Análise de Reviews**: A funcionalidade de Análise de Reviews do MyGameHub emprega algoritmos avançados de processamento de linguagem natural para discernir os sentimentos subjacentes nas avaliações postadas pelos usuários. Esta ferramenta sofisticada vasculha as reviews de jogos, examinando nuances e contextos para determinar as percepções e emoções expressas, sejam elas positivas, negativas ou neutras. Com esse entendimento detalhado do sentimento dos usuários, o MyGameHub consegue não apenas aprimorar a precisão das recomendações de jogos, mas também fornecer insights valiosos aos desenvolvedores sobre a recepção de seus jogos, capacitando-os a aperfeiçoar experiências futuras.
+- **Análise de Reviews**: A funcionalidade de Análise de Reviews do MyGameHub emprega algoritmos avançados de processamento de linguagem natural para discernir os sentimentos subjacentes nas avaliações postadas pelos usuários. A imagem descreve claramente o seu funcionamento, em que um modelo de machine learning pré-treinado avalia automaticamente o conteúdo das reviews submetidas pelos usuários para classificar como positivas ou negativas. Isso permite que a plataforma agregue feedback valioso sobre jogos, fornecendo insights rápidos sobre as opiniões dos jogadores e enriquecendo a experiência do usuário no site.
 
 ![image](https://github.com/ES2-UFPI/MyGameHub/blob/master/src/images/sentiment.png)
 

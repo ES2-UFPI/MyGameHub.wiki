@@ -89,7 +89,7 @@ As correntes são compostas por elos. Cada ação que os desenvolvedores agrupa
 - Recuperar dados do armazenamento em nuvem.
 - Traduzir de um idioma para outro.
 
-```
+```py
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
@@ -159,10 +159,8 @@ chat_history = ChatMessageHistory()
 Cada vez que um usuário interage com o chatbot, a mensagem do usuário e a resposta do bot são adicionadas à memória. Isso ajuda a preservar o contexto da conversa.
 
 ```py
-# Adicionando mensagem do usuário
 chat_history.add_user_message("Qual é a capital da França?")
 
-# Adicionando resposta do AI
 chat_history.add_ai_message("A capital da França é Paris.")
 ```
 
@@ -173,11 +171,9 @@ Ao gerar uma resposta, o sistema pode revisar as mensagens anteriores para forne
 from langchain.llms import OpenAI
 from langchain.chains import CompletionChain
 
-# Configurando o modelo de linguagem
 llm = OpenAI(api_key="your_api_key")
 completion_chain = CompletionChain(llm=llm)
 
-# Gerando uma resposta usando o histórico
 context = " ".join([msg.content for msg in chat_history.messages])
 response = completion_chain(f"Baseado na conversa: {context} Qual a maior cidade da França?")
 ```
@@ -186,7 +182,6 @@ response = completion_chain(f"Baseado na conversa: {context} Qual a maior cidade
 Permitir que usuários ou desenvolvedores revisem o histórico de mensagens pode ser útil para depuração ou melhoria da experiência do usuário.
 
 ```py
-# Imprimir todo o histórico de conversa
 for message in chat_history.messages:
     if isinstance(message, HumanMessage):
         print(f"Usuário: {message.content}")

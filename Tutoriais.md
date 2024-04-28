@@ -58,6 +58,14 @@ import matplotlib.pyplot as plt
 df = pd.DataFrame(np.random.randn(50, 2), columns=['A', 'B'])
 st.line_chart(df)
 ```
+- **Conexões**:
+Deve se usar o `@st.cache_resource` para armazenar em cache as conexões. Esta é a solução mais geral que permite usar quase qualquer conexão de qualquer biblioteca Python. No entanto, o Streamlit também oferece uma maneira conveniente de lidar com algumas das conexões mais populares, como SQL! st.connection cuida do armazenamento em cache para você, para que você possa desfrutar de menos linhas de código. 
+```python
+conn = st.connection("my_database")
+df = conn.query("select * from my_table")
+st.dataframe(df)
+```
+
 # LangChain
 
 **LangChain** é um framework de código aberto para desenvolvimento de aplicativos alimentados por grandes modelos de linguagem (LLMs), como GPT-3 e GPT-4. Nesse sentido, fornece ferramentas e abstrações para melhorar a personalização, a precisão e a relevância das informações que os modelos geram. Por exemplo, os desenvolvedores podem usar componentes do LangChain para criar novas correntes (chains) de prompts ou personalizar modelos existentes. Ele também inclui componentes que permitem que os LLMs acessem novos conjuntos de dados sem necessitar de retreinamento.

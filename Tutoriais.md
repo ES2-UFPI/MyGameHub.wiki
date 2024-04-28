@@ -63,14 +63,14 @@ st.line_chart(df)
 **LangChain** é um framework de código aberto para desenvolvimento de aplicativos alimentados por grandes modelos de linguagem (LLMs), como GPT-3 e GPT-4. Nesse sentido, fornece ferramentas e abstrações para melhorar a personalização, a precisão e a relevância das informações que os modelos geram. Por exemplo, os desenvolvedores podem usar componentes do LangChain para criar novas correntes (chains) de prompts ou personalizar modelos existentes. Ele também inclui componentes que permitem que os LLMs acessem novos conjuntos de dados sem necessitar de retreinamento.
 
 Para utilizar o LangChain, os desenvolvedores instalam o framework em Python com o seguinte comando:
-```
+```bash
 pip install langchain
 ```
 
 É importante ressaltar que o uso de API’s de LLMs exige uma chave de API, que você pode obter criando uma conta e acessando aqui. Assim que tiver uma chave,
 deve-se defini-la como uma variável de ambiente executando:
 
-```
+```bash
 export OPENAI_API_KEY="..."
 ```
 ## Chain
@@ -114,7 +114,7 @@ O código acima cria uma cadeia de processamento de linguagem utilizando o frame
 
 Outro conceito bastante importante é o **RAG**. Essencialmente, o RAG é uma técnica de processamento de linguagem natural que une a capacidade de busca de informações de um "Retriever" com as habilidades de geração de texto de uma LLM. O "Retriever" procura em um grande banco de dados, ou "knowledge base", para encontrar fragmentos de texto relevantes para um determinado prompt ou pergunta; esses fragmentos são conhecidos como "documentos de suporte". Em seguida, modelos de linguagem sofisticados como GPT-3 ou GPT-4, utilizam esses documentos para entender o contexto e gerar uma resposta que não só é relevante e informada pelo conhecimento recuperado, mas também coesa e adaptada ao estilo da interação. Este processo permite que sistemas de IA produzam respostas que refletem um entendimento mais profundo e uma capacidade de resposta mais específica, tendo como base uma vasta quantidade de informações que vão além do treinamento inicial do modelo de linguagem.
 
-```
+```py
 from langchain_community.document_loaders import WebBaseLoader
 from langchain_openai import OpenAIEmbeddings
 from langchain_community.vectorstores import FAISS

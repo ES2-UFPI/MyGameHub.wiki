@@ -67,8 +67,7 @@ Para utilizar o LangChain, os desenvolvedores instalam o framework em Python com
 pip install langchain
 ```
 
-É importante ressaltar que o uso de API’s de LLMs exige uma chave de API, que você pode obter criando uma conta e acessando aqui. Assim que tiver uma chave,
-deve-se defini-la como uma variável de ambiente executando:
+É importante ressaltar que o uso de API’s de LLMs exige uma chave de API, que você pode obter criando uma conta e acessando aqui. No caso da OpenAI, por exemplo, assim que obtiver uma chave, deve-se defini-la como uma variável de ambiente executando:
 
 ```bash
 export OPENAI_API_KEY="..."

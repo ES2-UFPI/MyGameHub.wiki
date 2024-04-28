@@ -197,3 +197,46 @@ for message in chat_history.messages:
 ```
 
 Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.
+
+# PostgreSQL:
+O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)
+
+## Instalação:
+Para o exemplo dado, utilizamos o SO Ubuntu, baseado em Kernel Linux
+1. Atualizar o gerenciador de pacotes:
+
+Para atualizar, utilizamos o seguinte comando no terminal:
+```console
+sudo update
+```
+> Quando queremos instalar ou atualizar programas no linux, sempre devemos primeiro atualizar o gerenciador de pacotes, para sempre obtermos as ultimas versões dos programas.
+
+2. Instalar o PostgreSQL:
+
+Para instalar o PostgreSQL, o seguinte comando deve ser escrito no terminal:
+
+```console
+sudo apt install postgresql postgresql-contrib
+```
+
+> Isso garantirá que o PostgreSQL seja instalado, assim como o pacote contrib, que inclui várias extensões e ferramentas úteis.
+
+3. Verificar instalação:
+Podemos verificar se o PostgreSQL está em execução com o comando:
+```console
+sudo systemctl status postgresql
+```
+Caso esteja ativo, o OUTPUT se parecerá com isso:
+```console
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/lib/systemd/system/postgresql.service; enabled; vendor pr>
+     Active: active (exited) since Sun 2024-04-28 20:38:39 -03; 10s ago
+    Process: 31923 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 31923 (code=exited, status=0/SUCCESS)
+        CPU: 1ms
+```
+E para parar a execução do PostgreSQL:
+```console
+sudo systemctl stop postgresql
+
+```

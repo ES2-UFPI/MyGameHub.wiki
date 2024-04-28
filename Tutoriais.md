@@ -198,10 +198,12 @@ for message in chat_history.messages:
 
 Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.
 
-# PostgreSQL:
+Link Tutorial LangChain: https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing
+
+# PostgreSQL
 O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)
 
-## Instalação:
+## Instalação
 Para o exemplo dado, utilizamos o SO Ubuntu, baseado em Kernel Linux
 1. Atualizar o gerenciador de pacotes:
 

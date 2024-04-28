@@ -104,8 +104,6 @@ prompt = ChatPromptTemplate.from_messages([
 output_parser = StrOutputParser()
 
 chain = prompt | llm | output_parser
-
-chain.invoke({"input": "how can langsmith help with testing?"})
 ```
 
 O código acima cria uma cadeia de processamento de linguagem utilizando o framework **LangChain**, especificamente configurado para um chatbot que usa o serviço de IA da OpenAI. Ele inicia definindo uma instância do modelo de chat da OpenAI com uma chave de API. Um template de prompt é criado para simular uma conversa onde o sistema se apresenta como um escritor de documentação técnica de classe mundial. Em seguida, um parser de saída é configurado para interpretar a resposta como uma string. O prompt, o modelo de linguagem e o parser são elos combinados em uma cadeia, que é então invocada com uma entrada de usuário para gerar uma resposta sobre como o Langsmith pode ajudar com testes.
@@ -132,21 +130,68 @@ text_splitter = RecursiveCharacterTextSplitter()
 documents = text_splitter.split_documents(docs)
 vector = FAISS.from_documents(documents, embeddings)
 
-prompt = ChatPromptTemplate.from_template("""Answer the following question based only on the provided context:
-
-<context>
-{context}
-</context>
-
-Question: {input}""")
+prompt = ...
 
 document_chain = create_stuff_documents_chain(llm, prompt)
 
 retriever = vector.as_retriever()
 retrieval_chain = create_retrieval_chain(retriever, document_chain)
-
-response = retrieval_chain.invoke({"input": "how can langsmith help with testing?"})
-print(response["answer"])
 ```
 
-O código acima utiliza o Langchain para implementar um sistema de busca e resposta baseado em RAG (Retrieval Augmented Generation). Primeiramente, ele carrega documentos de um website via WebBaseLoader, os divide com RecursiveCharacterTextSplitter, e gera embeddings desses documentos, que são representações vetoriais dos docs, usando OpenAIEmbeddings. Os embeddings são indexados em uma estrutura FAISS para recuperação eficiente conhecida como “vector store”. Utilizando um template de prompt e a cadeia de documentos create_stuff_documents_chain, o sistema configura o vector.as_retriever() para extrair informações relevantes dos documentos indexados. O resultado final é uma resposta gerada, baseada no conteúdo mais relevante encontrado, à pergunta do usuário sobre a utilidade do Langsmith em testes.
+O código acima utiliza o Langchain para implementar um sistema de busca e resposta baseado em RAG (Retrieval Augmented Generation). 
+
+Primeiramente, ele carrega documentos de um website via WebBaseLoader, os divide com RecursiveCharacterTextSplitter, e gera embeddings desses documentos, que são representações vetoriais dos docs, usando OpenAIEmbeddings. Os embeddings são indexados em uma estrutura FAISS para recuperação eficiente conhecida como “vector store”. Utilizando um template de prompt e a cadeia de documentos create_stuff_documents_chain, o sistema configura o recuperador de informações (retriever) a partir do comando vector.as_retriever() para extrair informações relevantes dos documentos indexados. Por fim, cria-se uma nova chain que une a corrente de documentos e o retriever.
+
+## Memory 
+
+No Langchain, a **memória** é uma funcionalidade crucial que permite que os chatbots mantenham o contexto de conversas anteriores para fornecer respostas mais coerentes e contextualizadas. A memória do chatbot armazena as interações passadas, tanto perguntas do usuário quanto respostas da IA, facilitando a construção de um diálogo contínuo e significativo.
+
+1. Inicialização da Memória
+Para iniciar a memória que armazenará o histórico das conversas, você pode criar uma classe ou utilizar uma classe pronta do Langchain, como ChatMessageHistory. Esta classe será responsável por manter o registro de todas as mensagens.
+
+```py
+from langchain.memory import ChatMessageHistory
+
+chat_history = ChatMessageHistory()
+```
+
+2. Adicionando Mensagens à Memória
+Cada vez que um usuário interage com o chatbot, a mensagem do usuário e a resposta do bot são adicionadas à memória. Isso ajuda a preservar o contexto da conversa.
+
+```py
+# Adicionando mensagem do usuário
+chat_history.add_user_message("Qual é a capital da França?")
+
+# Adicionando resposta do AI
+chat_history.add_ai_message("A capital da França é Paris.")
+```
+
+3. Utilizando a Memória para Gerar Respostas
+Ao gerar uma resposta, o sistema pode revisar as mensagens anteriores para fornecer uma resposta contextualmente apropriada.
+
+```py
+from langchain.llms import OpenAI
+from langchain.chains import CompletionChain
+
+# Configurando o modelo de linguagem
+llm = OpenAI(api_key="your_api_key")
+completion_chain = CompletionChain(llm=llm)
+
+# Gerando uma resposta usando o histórico
+context = " ".join([msg.content for msg in chat_history.messages])
+response = completion_chain(f"Baseado na conversa: {context} Qual a maior cidade da França?")
+```
+
+4. Acessando e Revisando o Histórico de Conversas
+Permitir que usuários ou desenvolvedores revisem o histórico de mensagens pode ser útil para depuração ou melhoria da experiência do usuário.
+
+```py
+# Imprimir todo o histórico de conversa
+for message in chat_history.messages:
+    if isinstance(message, HumanMessage):
+        print(f"Usuário: {message.content}")
+    elif isinstance(message, AIMessage):
+        print(f"AI: {message.content}")
+```
+
+Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.

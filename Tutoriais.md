@@ -242,3 +242,4 @@ E para parar a execução do PostgreSQL:
 sudo systemctl stop postgresql
 
 ```
+## BART

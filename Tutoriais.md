@@ -323,6 +323,7 @@ DROP TABLE usuarios;
 
 O BERT é uma técnica de processamento de linguagem natural usado para extrair características de textos por embeddings, representações numéricas de palavras, ou podemos ajustar esses modelos em uma tarefa específica, como análise de avaliações. Os Embeddings servem de entrada para outro modelo (Classifier), que pode ser uma rede neural do tipo [MLP], e que será treinado para classificar se uma determinada frase é, por exemplo, Spam ou Não-Spam.
 
+## Instalação e Uso
 Para utilizar o BERT, você pode instalar a biblioteca transformers via pip:
 
 `pip install transformers`

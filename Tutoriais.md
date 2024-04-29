@@ -319,4 +319,4 @@ Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigo
 postgres=# 
 DROP TABLE usuarios;
 ```
-## BART
+# BART

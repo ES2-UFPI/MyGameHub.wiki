@@ -329,6 +329,8 @@ Para utilizar o BERT, você pode instalar a biblioteca transformers via pip:
 
 Depois de instalar a biblioteca, você pode importar o modelo BERT conforme necessário em seu código Python. Por exemplo, para importar o modelo BERT pré-treinado:
 
-`from transformers import BertModel, BertTokenizer`
+```py
+from transformers import BertModel, BertTokenizer
 
-`model = BertModel.from_pretrained('bert-base-uncased')`
+model = BertModel.from_pretrained('bert-base-uncased')
+```

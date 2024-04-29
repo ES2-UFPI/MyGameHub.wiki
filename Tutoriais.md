@@ -319,4 +319,16 @@ Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigo
 postgres=# 
 DROP TABLE usuarios;
 ```
-# BART
+## BERT
+
+O BERT é uma técnica de processamento de linguagem natural usado para extrair características de textos por embeddings, representações numéricas de palavras, ou podemos ajustar esses modelos em uma tarefa específica, como análise de avaliações. Os Embeddings servem de entrada para outro modelo (Classifier), que pode ser uma rede neural do tipo [MLP], e que será treinado para classificar se uma determinada frase é, por exemplo, Spam ou Não-Spam.
+
+Para utilizar o BERT, você pode instalar a biblioteca transformers via pip:
+
+`pip install transformers`
+
+Depois de instalar a biblioteca, você pode importar o modelo BERT conforme necessário em seu código Python. Por exemplo, para importar o modelo BERT pré-treinado:
+
+`from transformers import BertModel, BertTokenizer`
+
+`model = BertModel.from_pretrained('bert-base-uncased')`

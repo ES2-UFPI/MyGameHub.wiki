@@ -319,7 +319,7 @@ Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigo
 postgres=# 
 DROP TABLE usuarios;
 ```
-## BERT
+# BERT
 
 O BERT é uma técnica de processamento de linguagem natural usado para extrair características de textos por embeddings, representações numéricas de palavras, ou podemos ajustar esses modelos em uma tarefa específica, como análise de avaliações. Os Embeddings servem de entrada para outro modelo (Classifier), que pode ser uma rede neural do tipo [MLP], e que será treinado para classificar se uma determinada frase é, por exemplo, Spam ou Não-Spam.
 
@@ -333,4 +333,30 @@ Depois de instalar a biblioteca, você pode importar o modelo BERT conforme nece
 from transformers import BertModel, BertTokenizer
 
 model = BertModel.from_pretrained('bert-base-uncased')
+```
+
+## Embeddings
+Os embeddings são uma forma de representação numérica de palavras, frases ou outros tipos de dados textuais em um espaço vetorial. Eles capturam as relações semânticas e contextuais entre as palavras, permitindo que modelos de linguagem compreendam e processem melhor o texto. Esses modelos pré-treinados, como o BERT, codificam palavras e sentenças em vetores de alta dimensão, onde propriedades semânticas e relacionamentos entre palavras são capturados de forma a representar melhor o significado do texto.
+
+```py
+def generate_embeddings(text):
+    tokenizer = BertTokenizer.from_pretrained('bert-base-uncased')
+    model = BertModel.from_pretrained('bert-base-uncased')
+    inputs = tokenizer(text, return_tensors='pt', max_length=512, truncation=True, padding=True)
+    with torch.no_grad():
+        outputs = model(**inputs)
+    embeddings = outputs.last_hidden_state.mean(dim=1).squeeze()
+    return embeddings.numpy()
+```
+Dessa forma, ao registrar os embeddings de 2 ou mais textos, podemos comparar e definir sua similaridade, por exemplo, calculando a similaridade de cosseno
+```py
+text = "Felizmente, o sol brilha intensamente sobre a vastidão do oceano azul"
+embedding1 = generate_embeddings(text)
+text2 = "Felizmente, o sol brilha intensamente sobre a vastidão do oceano cinza"
+embedding2 = generate_embeddings(text2)
+
+similarity = cosine_similarity([embedding1], [embedding2])
+
+print("Similaridade de cosseno:", similarity[0][0])
+Similaridade de cosseno: 0.99289227
 ```

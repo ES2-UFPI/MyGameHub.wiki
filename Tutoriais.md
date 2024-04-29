@@ -336,7 +336,6 @@ from transformers import BertModel, BertTokenizer
 
 model = BertModel.from_pretrained('bert-base-uncased')
 ```
-Tutorial em Video sobre o BERT: https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing
 
 ## Embeddings
 Os embeddings são uma forma de representação numérica de palavras, frases ou outros tipos de dados textuais em um espaço vetorial. Eles capturam as relações semânticas e contextuais entre as palavras, permitindo que modelos de linguagem compreendam e processem melhor o texto. Esses modelos pré-treinados, como o BERT, codificam palavras e sentenças em vetores de alta dimensão, onde propriedades semânticas e relacionamentos entre palavras são capturados de forma a representar melhor o significado do texto.
@@ -363,3 +362,5 @@ similarity = cosine_similarity([embedding1], [embedding2])
 print("Similaridade de cosseno:", similarity[0][0])
 Similaridade de cosseno: 0.99289227
 ```
+
+[Tutorial BERT](https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing)

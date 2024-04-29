@@ -66,7 +66,7 @@ df = conn.query("select * from my_table")
 st.dataframe(df)
 ```
 
-## Tutorial
+## Video
 
 [Tutorial Streamlit](https://drive.google.com/file/d/1dAw_pRwyLvBLgYNTcHFuPfbVjaDlhzU-/view?usp=sharing)
 
@@ -204,7 +204,7 @@ for message in chat_history.messages:
 
 Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.
 
-## Tutorial
+## Video
 
 [Tutorial LangChain](https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing)
 
@@ -241,7 +241,7 @@ Por fim, basta criar um projeto no site do LangSmith para visualizar as requisi�
 
 - Implantação e Monitoramento: Com ferramentas para implantação com um clique, monitoramento em tempo real e observabilidade abrangente, LangSmith permite que desenvolvedores implantem facilmente suas aplicações e as monitorem em produção. Isso inclui o rastreamento de métricas como latência, custo e qualidade, e garantir que a aplicação se comporte conforme o esperado sob várias condições.
 
-## Tutorial
+## Video
 
 [Tutorial LangSmith](https://drive.google.com/file/d/1nwDs_lTU8yqd7iveDLi5ltq8-iV2CX1X/view?usp=sharing)
 
@@ -363,7 +363,7 @@ postgres=#
 DROP TABLE usuarios;
 ```
 
-## Tutorial
+## Video
 
 [Tutorial Postgres](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
 
@@ -411,6 +411,6 @@ print("Similaridade de cosseno:", similarity[0][0])
 Similaridade de cosseno: 0.99289227
 ```
 
-## Tutorial
+## Video
 
 [Tutorial BERT](https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing)

@@ -241,10 +241,14 @@ Por fim, basta criar um projeto no site do LangSmith para visualizar as requisi�
 
 - Implantação e Monitoramento: Com ferramentas para implantação com um clique, monitoramento em tempo real e observabilidade abrangente, LangSmith permite que desenvolvedores implantem facilmente suas aplicações e as monitorem em produção. Isso inclui o rastreamento de métricas como latência, custo e qualidade, e garantir que a aplicação se comporte conforme o esperado sob várias condições.
 
-# PostgreSQL:
+[Tutorial LangSmith](https://drive.google.com/file/d/1nwDs_lTU8yqd7iveDLi5ltq8-iV2CX1X/view?usp=sharing)
+
+# PostgreSQL
+
 O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)
 
-## Instalação:
+## Instalação
+
 Para o exemplo dado, utilizamos o SO Ubuntu, baseado em Kernel Linux
 
 **1. Atualizar o gerenciador de pacotes:**
@@ -255,7 +259,7 @@ usuariolinux@random-linux:~$ sudo update
 ```
 > Quando queremos instalar ou atualizar programas no linux, sempre devemos primeiro atualizar o gerenciador de pacotes, para sempre obtermos as ultimas versões dos programas.
 
-**2. Instalar o PostgreSQL:**
+**2. Instalar o PostgreSQL**
 
 Para instalar o PostgreSQL, o seguinte comando deve ser escrito no terminal:
 
@@ -265,7 +269,7 @@ usuariolinux@random-linux:~$ sudo apt install postgresql postgresql-contrib
 
 > Isso garantirá que o PostgreSQL seja instalado, assim como o pacote contrib, que inclui várias extensões e ferramentas úteis.
 
-**3. Verificar instalação:**
+**3. Verificar instalação**
 
 Podemos verificar se o PostgreSQL está em execução com o comando:
 ```console
@@ -285,12 +289,12 @@ Caso esteja ativo, o OUTPUT se parecerá com isso:
 ```console
 usuariolinux@random-linux:~$ sudo systemctl start postgresql
 ```
-E para parar a execução do PostgreSQL:
+E para parar a execução do PostgreSQL
 ```console
 usuariolinux@random-linux:~$ sudo systemctl stop postgresql
 ```
 
-**5. Acessar PostgreSQL:**
+**5. Acessar PostgreSQL**
 
 Por padrão, o postgre cria um user chamado "postgres" durante a instalação:
 ```console
@@ -301,7 +305,7 @@ com isso, alteramos o user atual para postgres, então, agora o terminal se pare
 postgres@random-linux:~$ 
 ```
 
-**6. Acessando console PostgreSQL:**
+**6. Acessando console PostgreSQL**
 ```console
 postgres@random-linux:~$ psql
 ```
@@ -313,9 +317,9 @@ Type "help" for help.
 postgres=#
 ```
 
-## Manipulando o Banco de Dados:
+## Manipulando o Banco de Dados
 
-**1. Criando tabelas:**
+**1. Criando tabelas**
 ```sql
 postgres=# 
 CREATE TABLE usuarios (
@@ -326,7 +330,7 @@ CREATE TABLE usuarios (
 ```
 Isso criará a tabela usuários com as colunas id, nome e idade, sendo id uma chave primária autoincrementada
 
-**2. Inserindo dados na tabela:**
+**2. Inserindo dados na tabela**
 ```sql
 postgres=#
 INSERT INTO usuarios (nome, idade) VALUES ('João', 30);
@@ -350,7 +354,7 @@ E, se todas operações até agora tiverem sido bem executadas, o output será:
 (2 rows)
 ```
 
-**4. Apagar tabelas:**
+**4. Apagar tabelas**
 Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigoso, pois a tabela não poderá ser recuperada:
 ```sql
 postgres=# 

@@ -65,6 +65,9 @@ conn = st.connection("my_database")
 df = conn.query("select * from my_table")
 st.dataframe(df)
 ```
+
+## Tutorial
+
 [Tutorial Streamlit](https://drive.google.com/file/d/1dAw_pRwyLvBLgYNTcHFuPfbVjaDlhzU-/view?usp=sharing)
 
 # LangChain
@@ -199,6 +202,8 @@ for message in chat_history.messages:
 
 Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.
 
+## Tutorial
+
 [Tutorial LangChain](https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing)
 
 # PostgreSQL:
@@ -317,6 +322,8 @@ postgres=#
 DROP TABLE usuarios;
 ```
 
+## Tutorial
+
 [Tutorial Postgres](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
 
 # BERT
@@ -362,5 +369,7 @@ similarity = cosine_similarity([embedding1], [embedding2])
 print("Similaridade de cosseno:", similarity[0][0])
 Similaridade de cosseno: 0.99289227
 ```
+
+## Tutorial
 
 [Tutorial BERT](https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing)

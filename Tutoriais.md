@@ -74,6 +74,8 @@ st.dataframe(df)
 
 **LangChain** é um framework de código aberto para desenvolvimento de aplicativos alimentados por grandes modelos de linguagem (LLMs), como GPT-3 e GPT-4. Nesse sentido, fornece ferramentas e abstrações para melhorar a personalização, a precisão e a relevância das informações que os modelos geram. Por exemplo, os desenvolvedores podem usar componentes do LangChain para criar novas correntes (chains) de prompts ou personalizar modelos existentes. Ele também inclui componentes que permitem que os LLMs acessem novos conjuntos de dados sem necessitar de retreinamento.
 
+## Instalação
+
 Para utilizar o LangChain, os desenvolvedores instalam o framework em Python com o seguinte comando:
 ```bash
 pip install langchain
@@ -205,6 +207,39 @@ Esses exemplos mostram como a memória pode ser implementada e manipulada em um 
 ## Tutorial
 
 [Tutorial LangChain](https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing)
+
+# LangSmith
+
+o **LangSmith**, uma ferramenta capaz de monitorar, avaliar e depurar aplicativos com LLMs, incluindo a capacidade de rastrear automaticamente todas as chamadas de modelo para detectar erros, analisar custos e testar o desempenho em diversas configurações de modelo. Essa visibilidade visa a capacitar aplicativos mais robustos e econômicos.
+
+## Instalação
+
+Para utilizar o LangSmith, os desenvolvedores necessitam ter o LangChain instalado:
+
+```bash
+pip install langchain
+```
+
+É importante ressaltar que o uso da ferramenta exige a configuração do ambiente para a conexão com os serviços de monitoramento do LangSmith:
+
+```bash
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_ENDPOINT="https://api.smith.langchain.com"
+LANGCHAIN_API_KEY="<your-api-key>"
+LANGCHAIN_PROJECT="tutorial_langchain"
+```
+
+Por fim, basta criar um projeto no site do LangSmith para visualizar as requisições feitas para a LLM.
+
+## Principais Conceitos e Recursos
+
+- Tracing e Runs: LangSmith utiliza um sistema de rastreamento sofisticado para monitorar e registrar cada operação dentro de uma aplicação LLM, chamadas de "runs". Esses runs podem ser ações individuais como chamar um LLM, formatar prompts ou executar funções, e são cruciais para análise detalhada de desempenho e depuração​ ([LangSmith](https://docs.smith.langchain.com/tracing/concepts))​​ ([LangSmith](https://docs.smith.langchain.com/monitoring/concepts))​.
+
+- Projetos e Traces: Um projeto no LangSmith é uma coleção de traces, onde um trace é um conjunto de runs relacionados que juntos representam uma operação completa ou solicitação de usuário. Essa estrutura ajuda a organizar e gerenciar os esforços de desenvolvimento em diferentes aspectos de uma aplicação​ ([LangSmith](https://docs.smith.langchain.com/tracing/concepts))​​ ([LangSmith](https://docs.smith.langchain.com/monitoring/concepts))​.
+
+- Avaliação e Testes: LangSmith permite que desenvolvedores criem conjuntos de dados a partir de pares de entrada e saída e usem esses conjuntos para testar e avaliar suas aplicações LLM. Isso pode ser feito usando avaliações manuais e métodos assistidos por IA, garantindo que as aplicações atendam aos padrões de qualidade desejados antes da implantação​ ([🦜️🔗 LangChain](https://python.langchain.com/docs/langsmith/walkthrough/))​.
+
+- Implantação e Monitoramento: Com ferramentas para implantação com um clique, monitoramento em tempo real e observabilidade abrangente, LangSmith permite que desenvolvedores implantem facilmente suas aplicações e as monitorem em produção. Isso inclui o rastreamento de métricas como latência, custo e qualidade, e garantir que a aplicação se comporte conforme o esperado sob várias condições​ ([LangChain](https://www.langchain.com/langsmith))​.
 
 # PostgreSQL:
 O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)

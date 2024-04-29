@@ -321,7 +321,7 @@ DROP TABLE usuarios;
 ```
 # BERT
 
-O BERT é uma técnica de processamento de linguagem natural usado para extrair características de textos por embeddings, representações numéricas de palavras, ou podemos ajustar esses modelos em uma tarefa específica, como análise de avaliações. Os Embeddings servem de entrada para outro modelo (Classifier), que pode ser uma rede neural do tipo [MLP], e que será treinado para classificar se uma determinada frase é, por exemplo, Spam ou Não-Spam.
+O BERT (Bidirectional Encoder Representations from Transformers) é um modelo avançado de processamento de linguagem natural desenvolvido pela Google. Ele utiliza a arquitetura dos Transformers e pode ser utilizado para diversos casos práticos, incluindo classificação de sentimentos e a geração de embeddings, por exemplo, que são representações numéricas densas de textos. Essas representações capturam contextos complexos de palavras dentro de frases devido à sua natureza bidirecional, o que permite ao modelo entender melhor o significado do texto. O BERT pode ser pré-treinado em grandes corpora de texto e depois ajustado (fine-tuned) para tarefas específicas, como classificação de texto (determinando se uma frase é spam ou não), análise de sentimentos, entre outras. Neste ajuste, os embeddings gerados pelo BERT são usados como entrada para outro modelo, como um classificador de rede neural tipo MLP (Multi-Layer Perceptron), que aprende a realizar a tarefa específica com base nas características extraídas pelo BERT.
 
 ## Instalação e Uso
 Para utilizar o BERT, você pode instalar a biblioteca transformers via pip:

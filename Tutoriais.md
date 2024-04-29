@@ -241,6 +241,8 @@ Por fim, basta criar um projeto no site do LangSmith para visualizar as requisi�
 
 - Implantação e Monitoramento: Com ferramentas para implantação com um clique, monitoramento em tempo real e observabilidade abrangente, LangSmith permite que desenvolvedores implantem facilmente suas aplicações e as monitorem em produção. Isso inclui o rastreamento de métricas como latência, custo e qualidade, e garantir que a aplicação se comporte conforme o esperado sob várias condições.
 
+## Tutorial
+
 [Tutorial LangSmith](https://drive.google.com/file/d/1nwDs_lTU8yqd7iveDLi5ltq8-iV2CX1X/view?usp=sharing)
 
 # PostgreSQL

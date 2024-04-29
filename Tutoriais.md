@@ -323,6 +323,7 @@ DROP TABLE usuarios;
 
 O BERT (Bidirectional Encoder Representations from Transformers) é um modelo avançado de processamento de linguagem natural desenvolvido pela Google. Ele utiliza a arquitetura dos Transformers e pode ser utilizado para diversos casos práticos, incluindo classificação de sentimentos e a geração de embeddings, por exemplo, que são representações numéricas densas de textos. Essas representações capturam contextos complexos de palavras dentro de frases devido à sua natureza bidirecional, o que permite ao modelo entender melhor o significado do texto. O BERT pode ser pré-treinado em grandes corpora de texto e depois ajustado (fine-tuned) para tarefas específicas, como classificação de texto (determinando se uma frase é spam ou não), análise de sentimentos, entre outras. Neste ajuste, os embeddings gerados pelo BERT são usados como entrada para outro modelo, como um classificador de rede neural tipo MLP (Multi-Layer Perceptron), que aprende a realizar a tarefa específica com base nas características extraídas pelo BERT.
 
+
 ## Instalação e Uso
 Para utilizar o BERT, você pode instalar a biblioteca transformers via pip:
 
@@ -335,6 +336,7 @@ from transformers import BertModel, BertTokenizer
 
 model = BertModel.from_pretrained('bert-base-uncased')
 ```
+Tutorial em Video sobre o BERT: https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing
 
 ## Embeddings
 Os embeddings são uma forma de representação numérica de palavras, frases ou outros tipos de dados textuais em um espaço vetorial. Eles capturam as relações semânticas e contextuais entre as palavras, permitindo que modelos de linguagem compreendam e processem melhor o texto. Esses modelos pré-treinados, como o BERT, codificam palavras e sentenças em vetores de alta dimensão, onde propriedades semânticas e relacionamentos entre palavras são capturados de forma a representar melhor o significado do texto.

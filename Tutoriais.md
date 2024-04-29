@@ -200,33 +200,35 @@ Esses exemplos mostram como a memória pode ser implementada e manipulada em um 
 
 Link Tutorial LangChain: https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing
 
-# PostgreSQL
+# PostgreSQL:
 O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)
 
-## Instalação
+## Instalação:
 Para o exemplo dado, utilizamos o SO Ubuntu, baseado em Kernel Linux
-1. Atualizar o gerenciador de pacotes:
+
+**1. Atualizar o gerenciador de pacotes:**
 
 Para atualizar, utilizamos o seguinte comando no terminal:
 ```console
-sudo update
+usuariolinux@random-linux:~$ sudo update
 ```
 > Quando queremos instalar ou atualizar programas no linux, sempre devemos primeiro atualizar o gerenciador de pacotes, para sempre obtermos as ultimas versões dos programas.
 
-2. Instalar o PostgreSQL:
+**2. Instalar o PostgreSQL:**
 
 Para instalar o PostgreSQL, o seguinte comando deve ser escrito no terminal:
 
 ```console
-sudo apt install postgresql postgresql-contrib
+usuariolinux@random-linux:~$ sudo apt install postgresql postgresql-contrib
 ```
 
 > Isso garantirá que o PostgreSQL seja instalado, assim como o pacote contrib, que inclui várias extensões e ferramentas úteis.
 
-3. Verificar instalação:
+**3. Verificar instalação:**
+
 Podemos verificar se o PostgreSQL está em execução com o comando:
 ```console
-sudo systemctl status postgresql
+usuariolinux@random-linux:~$ sudo systemctl status postgresql
 ```
 Caso esteja ativo, o OUTPUT se parecerá com isso:
 ```console
@@ -237,9 +239,80 @@ Caso esteja ativo, o OUTPUT se parecerá com isso:
    Main PID: 31923 (code=exited, status=0/SUCCESS)
         CPU: 1ms
 ```
+**4. Iniciar o serviço PostgreSQL:**
+
+```console
+usuariolinux@random-linux:~$ sudo systemctl start postgresql
+```
 E para parar a execução do PostgreSQL:
 ```console
-sudo systemctl stop postgresql
+usuariolinux@random-linux:~$ sudo systemctl stop postgresql
+```
 
+**5. Acessar PostgreSQL:**
+
+Por padrão, o postgre cria um user chamado "postgres" durante a instalação:
+```console
+usuariolinux@random-linux:~$ sudo -i -u postgres
+```
+com isso, alteramos o user atual para postgres, então, agora o terminal se parecerá como:
+```console
+postgres@random-linux:~$ 
+```
+
+**6. Acessando console PostgreSQL:**
+```console
+postgres@random-linux:~$ psql
+```
+agora, o console se parecerá com isso:
+```console
+psql (14.11 (Ubuntu 14.11-0ubuntu0.22.04.1))
+Type "help" for help.
+
+postgres=#
+```
+
+## Manipulando o Banco de Dados:
+
+**1. Criando tabelas:**
+```sql
+postgres=# 
+CREATE TABLE usuarios (
+    id SERIAL PRIMARY KEY,
+    nome VARCHAR(100),
+    idade INTEGER
+);
+```
+Isso criará a tabela usuários com as colunas id, nome e idade, sendo id uma chave primária autoincrementada
+
+**2. Inserindo dados na tabela:**
+```sql
+postgres=#
+INSERT INTO usuarios (nome, idade) VALUES ('João', 30);
+INSERT INTO usuarios (nome, idade) VALUES ('Maria', 25);
+```
+Isso irá inserir 2 usuários: um com nome João e idade 30, e outro com nome Maria e idade 25
+
+**3. Selecionando dados da tabela**
+Podemos exibir todas as linhas da tabela usuários com o comando:
+```sql
+postgres=# 
+SELECT * FROM usuarios;
+```
+
+E, se todas operações até agora tiverem sido bem executadas, o output será:
+```sql
+ id | nome  | idade 
+----+-------+-------
+  1 | João  |    30
+  2 | Maria |    25
+(2 rows)
+```
+
+**4. Apagar tabelas:**
+Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigoso, pois a tabela não poderá ser recuperada:
+```sql
+postgres=# 
+DROP TABLE usuarios;
 ```
 ## BART

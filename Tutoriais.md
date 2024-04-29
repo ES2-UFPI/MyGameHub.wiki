@@ -65,7 +65,8 @@ conn = st.connection("my_database")
 df = conn.query("select * from my_table")
 st.dataframe(df)
 ```
-Link tutorial streamlit: https://drive.google.com/file/d/1dAw_pRwyLvBLgYNTcHFuPfbVjaDlhzU-/view?usp=sharing
+[Tutorial Streamlit](https://drive.google.com/file/d/1dAw_pRwyLvBLgYNTcHFuPfbVjaDlhzU-/view?usp=sharing)
+
 # LangChain
 
 **LangChain** é um framework de código aberto para desenvolvimento de aplicativos alimentados por grandes modelos de linguagem (LLMs), como GPT-3 e GPT-4. Nesse sentido, fornece ferramentas e abstrações para melhorar a personalização, a precisão e a relevância das informações que os modelos geram. Por exemplo, os desenvolvedores podem usar componentes do LangChain para criar novas correntes (chains) de prompts ou personalizar modelos existentes. Ele também inclui componentes que permitem que os LLMs acessem novos conjuntos de dados sem necessitar de retreinamento.
@@ -198,14 +199,10 @@ for message in chat_history.messages:
 
 Esses exemplos mostram como a memória pode ser implementada e manipulada em um chatbot para manter um contexto de conversação, essencial para a continuidade e relevância das interações. A memória ajuda a criar uma experiência de usuário mais rica e personalizada, permitindo que o chatbot responda de forma mais inteligente e informada.
 
-Link Tutorial LangChain: https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing
+[Tutorial LangChain](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
 
 # PostgreSQL:
 O PostgreSQL é um sistema de gerenciamento de banco de dados relacional de código aberto e gratuito. Ele é conhecido por sua confiabilidade, robustez e recursos avançados. O PostgreSQL é altamente extensível e suporta uma ampla gama de recursos, incluindo tipos de dados personalizados, funções armazenadas, replicação, particionamento, entre outros. Ele é usado em uma variedade de aplicativos, desde pequenos projetos até grandes sistemas corporativos, devido à sua escalabilidade e desempenho. Além disso, é uma excelente opção para projetos que exigem conformidade com padrões de SQL e ACID (Atomicidade, Consistência, Isolamento e Durabilidade). Para mais informações, o site oficial pode ser acessado: [PostgreSQL.org](https://www.postgresql.org/)
-
-## Tutorial em vídeo:
-Todas as seguintes operações feitas, foram explicadas no vídeo autoral:
-[Tutorial](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
 
 ## Instalação:
 Para o exemplo dado, utilizamos o SO Ubuntu, baseado em Kernel Linux
@@ -319,6 +316,9 @@ Por fim, podemos apagar uma tabela inteira com um comando, o que pode ser perigo
 postgres=# 
 DROP TABLE usuarios;
 ```
+
+[Tutorial Postgres](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
+
 # BERT
 
 O BERT (Bidirectional Encoder Representations from Transformers) é um modelo avançado de processamento de linguagem natural desenvolvido pela Google. Ele utiliza a arquitetura dos Transformers e pode ser utilizado para diversos casos práticos, incluindo classificação de sentimentos e a geração de embeddings, por exemplo, que são representações numéricas densas de textos. Essas representações capturam contextos complexos de palavras dentro de frases devido à sua natureza bidirecional, o que permite ao modelo entender melhor o significado do texto. O BERT pode ser pré-treinado em grandes corpora de texto e depois ajustado (fine-tuned) para tarefas específicas, como classificação de texto (determinando se uma frase é spam ou não), análise de sentimentos, entre outras. Neste ajuste, os embeddings gerados pelo BERT são usados como entrada para outro modelo, como um classificador de rede neural tipo MLP (Multi-Layer Perceptron), que aprende a realizar a tarefa específica com base nas características extraídas pelo BERT.

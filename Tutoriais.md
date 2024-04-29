@@ -233,7 +233,7 @@ Por fim, basta criar um projeto no site do LangSmith para visualizar as requisi�
 
 ## Principais Conceitos e Recursos
 
-- Tracing e Runs: LangSmith utiliza um sistema de rastreamento sofisticado para monitorar e registrar cada operação dentro de uma aplicação LLM, chamadas de "runs". Esses runs podem ser ações individuais como chamar um LLM, formatar prompts ou executar funções, e são cruciais para análise detalhada de desempenho e depuração​ ([LangSmith](https://docs.smith.langchain.com/tracing/concepts))​​ ([LangSmith](https://docs.smith.langchain.com/monitoring/concepts))​.
+- Tracing e Runs: LangSmith utiliza um sistema de rastreamento sofisticado para monitorar e registrar cada operação dentro de uma aplicação LLM, chamadas de "runs". Esses runs podem ser ações individuais como chamar um LLM, formatar prompts ou executar funções, e são cruciais para análise detalhada de desempenho e depuração​​.
 
 - Projetos e Traces: Um projeto no LangSmith é uma coleção de traces, onde um trace é um conjunto de runs relacionados que juntos representam uma operação completa ou solicitação de usuário. Essa estrutura ajuda a organizar e gerenciar os esforços de desenvolvimento em diferentes aspectos de uma aplicação.
 

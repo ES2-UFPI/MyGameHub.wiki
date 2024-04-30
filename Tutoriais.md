@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 # Streamlit
 
-![image](https://images.ctfassets.net/23aumh6u8s0i/2Qhstbnq6i34wLoPoAjWoq/9f66f58a22870df0d72a3cbaf77ce5b6/streamlit_hero.jpg)
+<img src="https://images.ctfassets.net/23aumh6u8s0i/2Qhstbnq6i34wLoPoAjWoq/9f66f58a22870df0d72a3cbaf77ce5b6/streamlit_hero.jpg" width="600" height="400" style="display: block; margin: auto;">
  
 Para configurar um ambiente detalhado e otimizado para o desenvolvimento de aplicações interativas usando o Streamlit, é importante entender as funcionalidades e a flexibilidade que o Streamlit oferece. Vamos detalhar mais sobre o uso específico do Streamlit em um projeto, incluindo melhores práticas e funcionalidades avançadas.
 ## Instalação e Configuração do Ambiente

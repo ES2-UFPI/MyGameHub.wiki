@@ -1,3 +1,5 @@
+
+***
 # Preparação do Ambiente de trabalho 
 Para preparar um ambiente de trabalho adequado para a utilização do Python em um projeto, é importante seguir algumas etapas essenciais que garantam a organização, a compatibilidade das bibliotecas e a reprodutibilidade do ambiente por outros desenvolvedores ou em diferentes máquinas. Aqui estão os passos recomendados para configurar um ambiente Python:
 ## Instalação do Python
@@ -19,6 +21,8 @@ Para gerenciar as dependências do projeto, é importante criar um arquivo requi
 ```bash
 pip install -r requirements.txt
 ```
+
+***
 
 # Streamlit
 
@@ -425,3 +429,4 @@ Similaridade de cosseno: 0.99289227
 ## Video
 
 [Tutorial BERT](https://drive.google.com/file/d/1UWKBSM4mSwj2pc3d2AeydHq_4HhNP8sv/view?usp=sharing)
+***

@@ -77,6 +77,8 @@ st.dataframe(df)
 
 [Tutorial Streamlit](https://drive.google.com/file/d/1dAw_pRwyLvBLgYNTcHFuPfbVjaDlhzU-/view?usp=sharing)
 
+***
+
 # LangChain
 
 <img src="https://miro.medium.com/v2/resize:fit:1200/1*-PlFCd_VBcALKReO3ZaOEg.png" width="700" height="400" style="display: block; margin: auto;">
@@ -217,6 +219,8 @@ Esses exemplos mostram como a mem√≥ria pode ser implementada e manipulada em um 
 
 [Tutorial LangChain](https://drive.google.com/file/d/1ljuNmCvGjeaO2TrDmZkEhyaHvWlKUWlB/view?usp=sharing)
 
+***
+
 # LangSmith
 
 <img src="https://docs.smith.langchain.com/img/langsmith-preview.png" width="800" height="400" style="display: block; margin: auto;">
@@ -255,6 +259,8 @@ Por fim, basta criar um projeto no site do LangSmith para visualizar as requisi√
 ## Video
 
 [Tutorial LangSmith](https://drive.google.com/file/d/1nwDs_lTU8yqd7iveDLi5ltq8-iV2CX1X/view?usp=sharing)
+
+***
 
 # PostgreSQL
 
@@ -379,6 +385,8 @@ DROP TABLE usuarios;
 ## Video
 
 [Tutorial Postgres](https://drive.google.com/file/d/1UgK6GyqlC9ICNfi2XaIjmaY8VHqsAmGC/view?usp=sharing)
+
+***
 
 # BERT
 

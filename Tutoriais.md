@@ -22,7 +22,7 @@ pip install -r requirements.txt
 
 # Streamlit
 
-<img src="https://images.ctfassets.net/23aumh6u8s0i/2Qhstbnq6i34wLoPoAjWoq/9f66f58a22870df0d72a3cbaf77ce5b6/streamlit_hero.jpg" width="800" height="400" style="display: block; margin: auto;">
+<img src="https://images.ctfassets.net/23aumh6u8s0i/2Qhstbnq6i34wLoPoAjWoq/9f66f58a22870df0d72a3cbaf77ce5b6/streamlit_hero.jpg" width="700" height="400" style="display: block; margin: auto;">
  
 Para configurar um ambiente detalhado e otimizado para o desenvolvimento de aplicações interativas usando o Streamlit, é importante entender as funcionalidades e a flexibilidade que o Streamlit oferece. Vamos detalhar mais sobre o uso específico do Streamlit em um projeto, incluindo melhores práticas e funcionalidades avançadas.
 ## Instalação e Configuração do Ambiente
@@ -75,7 +75,7 @@ st.dataframe(df)
 
 # LangChain
 
-<img src="https://miro.medium.com/v2/resize:fit:1200/1*-PlFCd_VBcALKReO3ZaOEg.png" width="500" height="400" style="display: block; margin: auto;">
+<img src="https://miro.medium.com/v2/resize:fit:1200/1*-PlFCd_VBcALKReO3ZaOEg.png" width="700" height="400" style="display: block; margin: auto;">
 
 **LangChain** é um framework de código aberto para desenvolvimento de aplicativos alimentados por grandes modelos de linguagem (LLMs), como GPT-3 e GPT-4. Nesse sentido, fornece ferramentas e abstrações para melhorar a personalização, a precisão e a relevância das informações que os modelos geram. Por exemplo, os desenvolvedores podem usar componentes do LangChain para criar novas correntes (chains) de prompts ou personalizar modelos existentes. Ele também inclui componentes que permitem que os LLMs acessem novos conjuntos de dados sem necessitar de retreinamento.
 
@@ -378,7 +378,7 @@ DROP TABLE usuarios;
 
 # BERT
 
-<img src="https://karmajack.com/wp-content/uploads/2019/12/Google-BERT-What-you-probably-didnt-know-about-the-AI.png" width="600" height="400" style="display: block; margin: auto;">
+<img src="https://karmajack.com/wp-content/uploads/2019/12/Google-BERT-What-you-probably-didnt-know-about-the-AI.png" width="700" height="400" style="display: block; margin: auto;">
 
 O BERT (Bidirectional Encoder Representations from Transformers) é um modelo avançado de processamento de linguagem natural desenvolvido pela Google. Ele utiliza a arquitetura dos Transformers e pode ser utilizado para diversos casos práticos, incluindo classificação de sentimentos e a geração de embeddings, por exemplo, que são representações numéricas densas de textos. Essas representações capturam contextos complexos de palavras dentro de frases devido à sua natureza bidirecional, o que permite ao modelo entender melhor o significado do texto. O BERT pode ser pré-treinado em grandes corpora de texto e depois ajustado (fine-tuned) para tarefas específicas, como classificação de texto (determinando se uma frase é spam ou não), análise de sentimentos, entre outras. Neste ajuste, os embeddings gerados pelo BERT são usados como entrada para outro modelo, como um classificador de rede neural tipo MLP (Multi-Layer Perceptron), que aprende a realizar a tarefa específica com base nas características extraídas pelo BERT.
 

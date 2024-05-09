@@ -11,4 +11,5 @@ Como um verdadeiro hub, o MyGameHub é o destino definitivo para entusiastas de 
 * [Wladimir Gadelha dos Santos](https://github.com/Vlaady)
 # Documentação:
 * [Especificação dos requisitos de software](https://docs.google.com/document/d/1-DvNwFMNgq6-4bpxJEDKgbP5q3fUQrxpDOqnYyb0RGY/edit)
+* [Product Backlog](https://docs.google.com/spreadsheets/d/1qQ1VEeNG_qRpd0mxHjcb2OvoSotohGkLPrkkOqH7-KE/edit?usp=sharing)
 

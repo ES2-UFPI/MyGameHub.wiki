@@ -36,6 +36,7 @@
 2-Sistema de login | Permite que os usuários criem uma conta e façam login para acessar funcionalidades personalizadas |[#2](https://github.com/ES2-UFPI/MyGameHub/issues/2)| 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[ ] </li></ul>|
 3-Sistema de Busca e filtro| Opção de pesquisar por jogos e filtrar com base em gêneros, preço e outros critérios |[#4](https://github.com/ES2-UFPI/MyGameHub/issues/4) | 3 |[Wladimir Gadelha](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 4-Exibição do perfil + gráficos | Criar Tela para perfil do usuário contendo jogos mais jogados|[#3](https://github.com/ES2-UFPI/MyGameHub/issues/3)| 5|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+...| ... |...| ... |... |<ul><li>[ ] </li></ul>| Integração com Streamlit|[#5](https://github.com/ES2-UFPI/MyGameHub/issues/5)| 5|[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
 ...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho

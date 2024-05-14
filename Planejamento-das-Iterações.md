@@ -1,5 +1,3 @@
-### Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2 turma 2020-1): [Link](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
-
 # Iterações
 - 1ª Iteração
 - 2ª Iteração 
@@ -28,7 +26,7 @@
 |:---|:---|
 | Dono do Produto, Desenvolvedor e Revisor|[Luis](https://github.com/luishmq)|
 | Desenvolvedor e Revisor|[Emiliano Dias](https://github.com/emiliodl)|
-| Desenvolvedor e Revisor|[Wladimir Gadelha](https://github.com/Vlaadyx)|
+| Desenvolvedor e Revisor|[Wladimir Gadelha](https://github.com/Vlaady)|
 | Desenvolvedor e Revisor|[Kauã Sampaio de Farias](https://github.com/kausampa)|
 
 ## História Planejada do Sprint
@@ -36,7 +34,7 @@
 |:---|:---|:---|:--- |:---|:---|
 1-Sistema de Recomendação | Sugere jogos aos usuários com base em suas preferências e histórico de jogos |[#1](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 8 |[Luis](https://github.com/luishmq)|<ul><li>[x] </li></ul>|
 2-Sistema de login | Permite que os usuários criem uma conta e façam login para acessar funcionalidades personalizadas |[#2](https://github.com/ES2-UFPI/MyGameHub/issues/2)| 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[ ] </li></ul>|
-3-Sistema de Busca e filtro| Opção de pesquisar por jogos e filtrar com base em gêneros, preço e outros critérios |[#4](https://github.com/ES2-UFPI/MyGameHub/issues/4) | 3 |[Wladimir Gadelha](https://github.com/Vlaadyx)|<ul><li>[ ] </li></ul>|
+3-Sistema de Busca e filtro| Opção de pesquisar por jogos e filtrar com base em gêneros, preço e outros critérios |[#4](https://github.com/ES2-UFPI/MyGameHub/issues/4) | 3 |[Wladimir Gadelha](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 4-Exibição do perfil + gráficos | Criar Tela para perfil do usuário contendo jogos mais jogados|[#3](https://github.com/ES2-UFPI/MyGameHub/issues/3)| 5|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
 ...| ... |...| ... |... |<ul><li>[ ] </li></ul>|
 

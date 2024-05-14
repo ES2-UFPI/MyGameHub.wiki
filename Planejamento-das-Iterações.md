@@ -1,17 +1,14 @@
 ### Exemplo construído a partir dos dados do repositório do projeto QuizMania (ES2 turma 2020-1): [Link](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
 
-# Atalhos
-- [1ª Iteração](https://github.com/ES2-UFPI/MyGameHub/wiki/Plano-de-Itera%C3%A7%C3%B5es#1%C2%BA-itera%C3%A7%C3%A3o)
-- [2ª Iteração](https://github.com/ES2-UFPI/MyGameHub/wiki/Plano-de-Itera%C3%A7%C3%B5es#2%C2%BA-itera%C3%A7%C3%A3o)
-- [3ª Iteração](https://github.com/ES2-UFPI/MyGameHub/wiki/Plano-de-Itera%C3%A7%C3%B5es#3%C2%BA-itera%C3%A7%C3%A3o)
+# Iterações
+- 1ª Iteração
+- 2ª Iteração 
+- 3ª Iteração
 
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Sprint 1: Planejamento | [Kauã Sampaio de Farias](https://github.com/kauasampa) |
-| 03/01/2021 | 0.2 | Sprint 1: Correção Planejamento | [Emiliano Dias](https://github.com/emiliodl) |
-| 05/01/2021 | 0.3 | Sprint 1: Avaliação de Desempenho | [Luis](https://github.com/luishmq) |
-| 06/01/2021 | 0.4 | Sprint 1: Review e Retrospective | [Wladimir Gadelha](https://github.com/Vlaadyx)  |
+| 14/05/2024 | 0.1 | Sprint 1: Planejamento | [Kauã Sampaio de Farias](https://github.com/kauasampa) |
 |  | ... |  |  
 
 

@@ -24,7 +24,7 @@
 ## Papéis
 | Papel | Nome |
 |:---|:---|
-| Dono do Produto, Desenvolvedor e Revisor|[Luis](https://github.com/luishmq)|
+| Desenvolvedor e Revisor|[Luis](https://github.com/luishmq)|
 | Desenvolvedor e Revisor|[Emiliano Dias](https://github.com/emiliodl)|
 | Desenvolvedor e Revisor|[Wladimir Gadelha](https://github.com/Vlaady)|
 | Desenvolvedor e Revisor|[Kauã Sampaio de Farias](https://github.com/kausampa)|

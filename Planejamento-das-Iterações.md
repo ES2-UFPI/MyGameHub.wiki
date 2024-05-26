@@ -17,7 +17,7 @@
 |:--- |:--- |
 | Data de Início | 14/05/2024|
 | Data de Término| 28/05/2024 |
-| Total de Pontos | 22 |
+| Total de Pontos | 19 |
 | Duração | 14 dias |
 | Líder | [Kauã Sampaio de Farias](https://github.com/kausampa) |
 

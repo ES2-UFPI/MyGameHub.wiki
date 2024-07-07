@@ -91,9 +91,9 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Implementação do Componente Retriever do ChatBot | Implementação da lógica do componente recuperador de informações externas sobre jogos da Steam para o ChatBot com Gen AI |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
+1- Integração com o Streamlit | Finalização do ChatBot com a integração com Streamlit |[#16](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 2- Definição do encadeamento dos componentes | Implementação dos demais componentes, como o prompt, modelo e parser, assim como o encadeamento entre eles com LangChain |[#15](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 8 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
-3- Integração com o Streamlit | Finalização do ChatBot com a integração com Streamlit |[#16](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
+3- Implementação do Componente Retriever do ChatBot | Implementação da lógica do componente recuperador de informações externas sobre jogos da Steam para o ChatBot com Gen AI |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 2- Funcionalidade de review e exibição gráfica. | Permite que os usuários criem uma conta com o intuito de depois fazer o login para acessar funcionalidades personalizadas |[#2](https://github.com/ES2-UFPI/MyGameHub/issues/2)| 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 3- Login do usuário| Funcionalidade para o usuário acessar a plataforma |[#4](https://github.com/ES2-UFPI/MyGameHub/issues/4) | 3 |[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[x] </li></ul>|
 4- Funcionalidade de busca e filtro de jogos | Opção de pesquisar por jogos e filtrar com base em gêneros, preço e outros critérios|[#3](https://github.com/ES2-UFPI/MyGameHub/issues/3)| 5|[Wladimir Gadelha](https://github.com/Vlaady)| <ul><li>[x] </li></ul> |

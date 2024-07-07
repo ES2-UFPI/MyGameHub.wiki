@@ -7,6 +7,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 14/05/2024 | 0.1 | Sprint 1: Planejamento | [Kauã Sampaio de Farias](https://github.com/kauasampa) |
+| 09/07/2024 | 0.1 | Sprint 2: Planejamento | [Luis Henrique Miranda Queiroz](https://github.com/kauasampa) |
 |  | ... |  |  
 
 

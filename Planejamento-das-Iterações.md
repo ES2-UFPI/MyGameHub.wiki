@@ -94,7 +94,7 @@
 1- Integração com o Streamlit | Finalização do ChatBot com a integração com Streamlit |[#16](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 2- Definição do encadeamento dos componentes | Implementação dos demais componentes, como o prompt, modelo e parser, assim como o encadeamento entre eles com LangChain |[#15](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 8 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 3- Implementação do Componente Retriever do ChatBot | Implementação da lógica do componente recuperador de informações externas sobre jogos da Steam para o ChatBot com Gen AI |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
-4- Implementação da tela de login da plataforma ||[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
+4- Implementação da tela de login da plataforma ||[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 5- Implementação do gerenciamento de preferências do usuário| Funcionalidade para o usuário definir configurações e preferências na plataforma|[#19](https://github.com/ES2-UFPI/MyGameHub/issues/19) | 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 6- Implementação do perfil do usuário | Painel principal com informações relevantes da conta|[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5|[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 

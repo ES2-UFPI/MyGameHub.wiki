@@ -95,8 +95,8 @@
 2- Definição do encadeamento dos componentes | Implementação dos demais componentes, como o prompt, modelo e parser, assim como o encadeamento entre eles com LangChain |[#15](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 8 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 3- Implementação do Componente Retriever do ChatBot | Implementação da lógica do componente recuperador de informações externas sobre jogos da Steam para o ChatBot com Gen AI |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[] </li></ul>|
 4- Implementação da tela de login da plataforma ||[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
-5- Login do usuário| Funcionalidade para o usuário acessar a plataforma |[#18](https://github.com/ES2-UFPI/MyGameHub/issues/18) | 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
-6- Funcionalidade de busca e filtro de jogos | Opção de pesquisar por jogos e filtrar com base em gêneros, preço e outros critérios|[#3](https://github.com/ES2-UFPI/MyGameHub/issues/3)| 5|[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
+5- Implementação do gerenciamento de preferências do usuário| Funcionalidade para o usuário definir configurações e preferências na plataforma|[#19](https://github.com/ES2-UFPI/MyGameHub/issues/19) | 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
+6- Implementação do perfil do usuário | Painel principal com informações relevantes da conta|[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5|[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

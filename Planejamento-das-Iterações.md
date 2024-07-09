@@ -98,6 +98,8 @@
 5- Implementação do gerenciamento de preferências do usuário| Funcionalidade para o usuário definir configurações e preferências na plataforma|[#19](https://github.com/ES2-UFPI/MyGameHub/issues/19) | 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 6- Implementação do perfil do usuário | Painel principal com informações relevantes da conta|[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5|[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|
 7- Atualizar hospedagem do banco de dados. | Painel principal com informações relevantes da conta|[#21](https://github.com/ES2-UFPI/MyGameHub/issues/21)| 5|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[x] </li></ul>|
+8- Implementação da parte inicial do Journal | O usuário poderá ter acesso a noticias sobre os jogos mais comentados do mês |[#20](https://github.com/ES2-UFPI/MyGameHub/issues/20)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[] </li></ul>|
+9- Implementação das funcionalidades de filtro e busca para navegação no Journal |  |[#24](https://github.com/ES2-UFPI/MyGameHub/issues/24)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

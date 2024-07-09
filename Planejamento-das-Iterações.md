@@ -97,9 +97,9 @@
 4- Implementação da tela de login da plataforma ||[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[ ] </li></ul>|
 5- Implementação do gerenciamento de preferências do usuário| Funcionalidade para o usuário definir configurações e preferências na plataforma|[#19](https://github.com/ES2-UFPI/MyGameHub/issues/19) | 3 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[ ] </li></ul>|
 6- Implementação do perfil do usuário | Painel principal com informações relevantes da conta|[#17](https://github.com/ES2-UFPI/MyGameHub/issues/17)| 5|[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[ ] </li></ul>|
-7- Atualizar hospedagem do banco de dados. | Painel principal com informações relevantes da conta|[#21](https://github.com/ES2-UFPI/MyGameHub/issues/21)| 1|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
-8- Criar visual da aba lista de desejos. | Adicionar aba "Lista de desejos" e integrá-la com streamlit|[#22](https://github.com/ES2-UFPI/MyGameHub/issues/22)| 2|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
-9- Interação da lista de desejos com o usuário. | Fazer interação do usuário com a lista de desejos.|[#23](https://github.com/ES2-UFPI/MyGameHub/issues/23)| 2|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
+7- Atualizar hospedagem do banco de dados. | Painel principal com informações relevantes da conta|[#21](https://github.com/ES2-UFPI/MyGameHub/issues/21)| 2|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
+8- Criar visual da aba lista de desejos. | Adicionar aba "Lista de desejos" e integrá-la com streamlit|[#22](https://github.com/ES2-UFPI/MyGameHub/issues/22)| 3|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
+9- Interação da lista de desejos com o usuário. | Fazer interação do usuário com a lista de desejos.|[#23](https://github.com/ES2-UFPI/MyGameHub/issues/23)| 3|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
 10- Implementação da parte inicial do Journal | O usuário poderá ter acesso a noticias sobre os jogos mais comentados do mês |[#20](https://github.com/ES2-UFPI/MyGameHub/issues/20)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 11- Implementação das funcionalidades de filtro e busca para navegação no Journal |  |[#24](https://github.com/ES2-UFPI/MyGameHub/issues/24)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 

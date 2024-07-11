@@ -102,6 +102,7 @@
 9- Interação da lista de desejos com o usuário. | Fazer interação do usuário com a lista de desejos.|[#23](https://github.com/ES2-UFPI/MyGameHub/issues/23)| 4|[Kauã Sampaio](https://github.com/kauasampa) |<ul><li>[ ] </li></ul>|
 10- Implementação da parte inicial do Journal | O usuário poderá ter acesso a noticias sobre os jogos mais comentados do mês |[#20](https://github.com/ES2-UFPI/MyGameHub/issues/20)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 11- Implementação das funcionalidades de filtro e busca para navegação no Journal |  |[#24](https://github.com/ES2-UFPI/MyGameHub/issues/24)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+12- Manutenção do sistema e tela de login | Atualização do banco de dados que foi expirado, além da integração da funcionalidade de login com a tela criada recentemente e correção de bugs |[#33](https://github.com/ES2-UFPI/MyGameHub/issues/33)| 5 |[Emiliano Dias](https://github.com/emiliodl)|<ul><li>[x] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

@@ -91,7 +91,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Integração com o Streamlit | Finalização do ChatBot com a integração com Streamlit |[#16](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
+1- Integração com o Streamlit | Finalização do ChatBot com a integração com Streamlit |[#16](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[x] </li></ul>|
 2- Definição do encadeamento dos componentes | Implementação dos demais componentes, como o prompt, modelo e parser, assim como o encadeamento entre eles com LangChain |[#15](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 8 |[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
 3- Implementação do Componente Retriever do ChatBot | Implementação da lógica do componente recuperador de informações externas sobre jogos da Steam para o ChatBot com Gen AI |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
 4- Implementação da tela de login da plataforma ||[#18](https://github.com/ES2-UFPI/MyGameHub/issues/18)| 5 |[Emiliano Dias](https://github.com/emiliodl) |<ul><li>[x] </li></ul>|

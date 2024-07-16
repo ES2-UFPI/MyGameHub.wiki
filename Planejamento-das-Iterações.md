@@ -103,6 +103,7 @@
 10- Implementação da parte inicial do Journal | O usuário poderá ter acesso a noticias sobre os jogos mais comentados do mês |[#20](https://github.com/ES2-UFPI/MyGameHub/issues/20)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 11- Implementação das funcionalidades de filtro e busca para navegação no Journal |  |[#24](https://github.com/ES2-UFPI/MyGameHub/issues/24)| 5 |[Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 12- Manutenção do sistema e tela de login | Atualização do banco de dados que foi expirado, além da integração da funcionalidade de login com a tela criada recentemente e correção de bugs |[#33](https://github.com/ES2-UFPI/MyGameHub/issues/33)| 5 |[Emiliano Dias](https://github.com/emiliodl)|<ul><li>[x] </li></ul>|
+13- Refatoração e Refinamento do Código | Refatoração do código para o chatbot de recomendações de acordo com o padrão Facade |[#14](https://github.com/ES2-UFPI/MyGameHub/issues/1)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

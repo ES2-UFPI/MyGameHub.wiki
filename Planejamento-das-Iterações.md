@@ -107,6 +107,7 @@
 14- Adição de feature para análise de sentimento | Adição de feature para análise de sentimento |[#42](https://github.com/ES2-UFPI/MyGameHub/issues/42)| 5 |[Luis](https://github.com/luishmq)|<ul><li>[x] </li></ul>|
 15- Resolução de bugs | Resolução de bugs na página de recomendações |[#41](https://github.com/ES2-UFPI/MyGameHub/issues/41)| 3 |[Luis](https://github.com/luishmq)|<ul><li>[x] </li></ul>|
 16- Criação do requirements | Criação do arquivo requirements.txt para realizar todas importações necessárias |[#45](https://github.com/ES2-UFPI/MyGameHub/issues/45)| 3 |[Emiliano](https://github.com/emiliodl)|<ul><li>[x] </li></ul>|
+17- Resolução de Bugs da pagina de Journal |  |[#50](https://github.com/ES2-UFPI/MyGameHub/issues/50)| 3 |[Wladimir](https://github.com/Vlaady)|<ul><li>[x] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

@@ -76,7 +76,7 @@
 |:--- |:--- |
 | Data de Início | 09/07/2024|
 | Data de Término| 23/07/2024 |
-| Total de Pontos |  |
+| Total de Pontos | 80 |
 | Duração | 14 dias |
 | Líder | [Luis Henrique Miranda Queiroz](https://github.com/luishmq) |
 

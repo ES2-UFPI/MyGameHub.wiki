@@ -114,7 +114,7 @@
 |:---|:---|:---|
 | Kauã Sampaio de Farias | Executou com êxito a criação da funcionalidade da lista de desejos do usuário. | 1 |
 | Luis Henrique Miranda | Executou com êxito a criação da funcionalidade de ChatBot com GenAI e Análise de Sentimento de Reviews. | 1 |
-| Wladimir Gadelha | Executou com êxito a criação da funcionalidade do Journal. | 1 |
+| Wladimir Gadelha | Executou com êxito a criação da funcionalidade do Journal e ajudou em bugs de algumas funcionalidades importantes. | 1 |
 | Emiliano Dias Sarmanho | Executou com êxito a criação da funcionalidade de Profile e integração de login com demais funcionalidades. | 1 |
 
 ***

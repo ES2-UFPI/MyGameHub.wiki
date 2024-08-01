@@ -146,9 +146,8 @@
 3- Deploy da aplicação| Implantação da aplicação |||[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI ||| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 5- Refactoring| Refactoring no código do ChatBot com Gen AI ||| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
-6- Padrões de Projeto | Implementação do padrão de projeto Facade no sistema de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
-7- Testes | Implementação do caso de teste para a feature de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
-8- Refactoring | Realizacao do refactoring no código de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+6- Testes | Implementação do caso de teste para a feature de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+7- Refactoring | Realizacao do refactoring no código de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

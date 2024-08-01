@@ -141,11 +141,11 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Manutenção da Wishlist | Refinamento da wishlist || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[ ] </li></ul>|
-2- Manutenção do Banco de Dados | Atualização de hospedagem e manutanção do banco de dados em nuvem || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[ ] </li></ul>|
-3- Deploy da aplicação| Implantação da aplicação || [Luis](https://github.com/luishmq) ||<ul><li>[ ] </li></ul>|
-4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI || [Luis](https://github.com/luishmq) ||<ul><li>[ ] </li></ul>|
-3- Refactoring| Refactoring no código do ChatBot com Gen AI || [Luis](https://github.com/luishmq) ||<ul><li>[ ] </li></ul>|
+1- Manutenção da Wishlist | Refinamento da wishlist || |[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+2- Manutenção do Banco de Dados | Atualização de hospedagem e manutanção do banco de dados em nuvem |||[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+3- Deploy da aplicação| Implantação da aplicação |||[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI || |[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+3- Refactoring| Refactoring no código do ChatBot com Gen AI || |[Luis](https://github.com/luishmq)|<ul><li>[ ] </li></ul>|
 
 
 ## Avaliação do Desempenho

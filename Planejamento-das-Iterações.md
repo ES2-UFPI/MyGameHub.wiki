@@ -148,6 +148,8 @@
 5- Refactoring| Refactoring no código do ChatBot com Gen AI ||| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 6- Teste Unitário | Implementação do caso de teste para a feature de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 7- Refactoring | Realizacao do refactoring no código de filtro e busca ||| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+8- Teste Unitário | Implementação do caso de teste para a feature de reviews e profile||| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
+9- Refactoring | Realizacao do refactoring no código de reviews e profile||| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

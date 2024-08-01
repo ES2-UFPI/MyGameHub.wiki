@@ -141,7 +141,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Manutenção da Wishlit | Refinamento da wishlist || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[ ] </li></ul>|
+1- Manutenção da Wishlist | Refinamento da wishlist || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[ ] </li></ul>|
 2- Manutenção do Banco de Dados | Atualização de hospedagem e manutanção do banco de dados em nuvem || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[ ] </li></ul>|
 3- Deploy da aplicação|  || [Luis](https://github.com/luishmq) ||<ul><li>[ ] </li></ul>|
 

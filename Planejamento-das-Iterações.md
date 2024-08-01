@@ -120,4 +120,37 @@
 ***
 
 # 3º Iteração
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 01/08/2024|
+| Data de Término| 08/08/2024 |
+| Total de Pontos | 79 |
+| Duração | 7 dias |
+| Líder | [Emiliano Dias](https://github.com/emiliodl)|
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Líder, Desenvolvedor e Revisor|[Emiliano Dias](https://github.com/emiliodl)|
+| Desenvolvedor e Revisor|[Wladimir Gadelha](https://github.com/Vlaady)|
+| Desenvolvedor e Revisor|[Luis](https://github.com/luishmq)|
+| Desenvolvedor e Revisor|[Kauã Sampaio de Farias](https://github.com/kauasampa)|
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+1- Manutenção da Wishlit |  || [Kauã Sampaio de Farias](https://github.com/kauasampa)||<ul><li>[x] </li></ul>|
+2- Deploy da aplicação|  || [Luis](https://github.com/luishmq) ||<ul><li>[x] </li></ul>|
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| Kauã Sampaio de Farias |  |  |
+| Luis Henrique Miranda | |  |
+| Wladimir Gadelha |  |  |
+| Emiliano Dias Sarmanho |  |  |
+
+***
 ...

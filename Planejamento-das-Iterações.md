@@ -152,6 +152,10 @@
 9- Refactoring | Realizacao do refactoring no código de reviews e profile||3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
 10- Teste Unitário | Implementação do caso de teste para a feature de wishlist||3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
 11- Refactoring | Realizacao do refactoring no código de wishlist||3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+12- Implementação do facade| Implementação do padrão de projeto Facade no código de wishlist||3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+13- Implementação do facade|  Implementação do padrão de projeto Facade no código do Chatbot||3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+14- Implementação do facade|  Implementação do padrão de projeto Facade no código de reviews e profile||3| [Emiliano](https://github.com/emiliodl|<ul><li>[ ] </li></ul>|
+15- Implementação do facade|  Implementação do padrão de projeto Facade no código de journal, filtro e busca||3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

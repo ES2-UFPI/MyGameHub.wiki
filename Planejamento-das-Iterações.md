@@ -141,11 +141,11 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-1- Manutenção da Wishlist | Refinamento da wishlist ||3|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
-2- Manutenção do Banco de Dados | Atualização de hospedagem e manutanção do banco de dados em nuvem ||5|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
-3- Deploy da aplicação| Implantação da aplicação ||3|[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
-4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI ||3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
-5- Refactoring| Refactoring no código do ChatBot com Gen AI ||3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+1- Manutenção da Wishlist | Refinamento da wishlist |[#57](https://github.com/ES2-UFPI/MyGameHub/issues/57)|3|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+2- Manutenção do Banco de Dados | Atualização de hospedagem e manutanção do banco de dados em nuvem |[#58](https://github.com/ES2-UFPI/MyGameHub/issues/58)|5|[Kauã Sampaio de Farias](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+3- Deploy da aplicação| Implantação da aplicação |[#56](https://github.com/ES2-UFPI/MyGameHub/issues/56)|3|[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI |[#59](https://github.com/ES2-UFPI/MyGameHub/issues/59)|3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+5- Refactoring| Refactoring no código do ChatBot com Gen AI |[#60](https://github.com/ES2-UFPI/MyGameHub/issues/60)|3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 6- Teste Unitário | Implementação do caso de teste para a feature de filtro e busca ||3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 7- Refactoring | Realizacao do refactoring no código de filtro e busca ||3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 8- Teste Unitário | Implementação do caso de teste para a feature de reviews e profile||3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|

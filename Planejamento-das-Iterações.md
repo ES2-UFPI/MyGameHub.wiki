@@ -146,16 +146,16 @@
 3- Deploy da aplicação| Implantação da aplicação |[#56](https://github.com/ES2-UFPI/MyGameHub/issues/56)|3|[Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 4- Teste Unitário| Testes Unitários no código do ChatBot com Gen AI |[#59](https://github.com/ES2-UFPI/MyGameHub/issues/59)|3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
 5- Refactoring| Refactoring no código do ChatBot com Gen AI |[#60](https://github.com/ES2-UFPI/MyGameHub/issues/60)|3| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
-6- Teste Unitário | Implementação do caso de teste para a feature de filtro e busca ||3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
-7- Refactoring | Realizacao do refactoring no código de filtro e busca ||3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
-8- Teste Unitário | Implementação do caso de teste para a feature de reviews e profile||3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
-9- Refactoring | Realizacao do refactoring no código de reviews e profile||3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
-10- Teste Unitário | Implementação do caso de teste para a feature de wishlist||3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
-11- Refactoring | Realizacao do refactoring no código de wishlist||3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
-12- Implementação do facade| Implementação do padrão de projeto Facade no código de wishlist||5| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
-13- Implementação do facade|  Implementação do padrão de projeto Facade no código do Chatbot||5| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
-14- Implementação do facade|  Implementação do padrão de projeto Facade no código de reviews e profile||5|  [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
-15- Implementação do facade|  Implementação do padrão de projeto Facade no código de journal, filtro e busca||5| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+6- Teste Unitário | Implementação do caso de teste para a feature de filtro e busca |[#60](https://github.com/ES2-UFPI/MyGameHub/issues/60)|3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+7- Refactoring | Realizacao do refactoring no código de filtro e busca |[#66](https://github.com/ES2-UFPI/MyGameHub/issues/68)|3| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
+8- Teste Unitário | Implementação do caso de teste para a feature de reviews e profile|[#61](https://github.com/ES2-UFPI/MyGameHub/issues/61)|3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
+9- Refactoring | Realizacao do refactoring no código de reviews e profile|[#64](https://github.com/ES2-UFPI/MyGameHub/issues/64)|3| [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
+10- Teste Unitário | Implementação do caso de teste para a feature de wishlist|[#75](https://github.com/ES2-UFPI/MyGameHub/issues/75)|3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+11- Refactoring | Realizacao do refactoring no código de wishlist|[#74](https://github.com/ES2-UFPI/MyGameHub/issues/74)|3| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+12- Implementação do facade| Implementação do padrão de projeto Facade no código de wishlist|[#70](https://github.com/ES2-UFPI/MyGameHub/issues/70)|5| [Kauã](https://github.com/kauasampa)|<ul><li>[ ] </li></ul>|
+13- Implementação do facade|  Implementação do padrão de projeto Facade no código do Chatbot|[#69](https://github.com/ES2-UFPI/MyGameHub/issues/69)|5| [Luis](https://github.com/luishmq) |<ul><li>[ ] </li></ul>|
+14- Implementação do facade|  Implementação do padrão de projeto Facade no código de reviews e profile|[#68](https://github.com/ES2-UFPI/MyGameHub/issues/68)|5|  [Emiliano](https://github.com/emiliodl)|<ul><li>[ ] </li></ul>|
+15- Implementação do facade|  Implementação do padrão de projeto Facade no código de journal, filtro e busca|[#66](https://github.com/ES2-UFPI/MyGameHub/issues/66)|5| [Wladimir](https://github.com/Vlaady)|<ul><li>[ ] </li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação

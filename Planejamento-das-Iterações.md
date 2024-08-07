@@ -160,10 +160,10 @@
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-| Kauã Sampaio de Farias |  |  |
-| Luis Henrique Miranda | |  |
-| Wladimir Gadelha |  |  |
-| Emiliano Dias Sarmanho |  |  |
+| Kauã Sampaio de Farias | Executou com êxito a criação de testes e refactoring nas funcionalidades de wishlist e login/registro, além da manutenção na wishlist.| 1.1 |  |  |
+| Luis Henrique Miranda |Executou com êxito a criação de testes e refactoring no chatbot.|1|  |  |
+| Wladimir Gadelha |Executou com êxito a criação de testes e refactoring nas funcionalidades de journal e busca/filtro.|1 ||  |  |
+| Emiliano Dias Sarmanho |Executou com êxito a criação de testes e refactoring nas funcionalidades de reviews e perfil.| 0.9 ||  |  |
 
 ***
 ...

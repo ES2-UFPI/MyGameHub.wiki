@@ -62,11 +62,13 @@ Todas as funcionalidades foram implementadas.
 
 - Erros técnicos relacionados à criação de novas branches para cada nova issue
 - Falha no gerenciamento de tempo em tarefas 
+- Falha na seleção das issues (poucas e muito complexas, é preciso quebrar em mais tasks)
 
 ### Ações
 
 - Gerenciar melhor o tempo de modo que um desenvolvedor não fique preso em uma mesma tarefa 
 - Estudo técnico de funcionalidades nativas do Github e melhor planejamento a partir disso
+- Melhor planejamento das issues/tasks da sprint, quebrando-as em partes menos complexas
 
 ***
 
@@ -149,7 +151,7 @@ Todas as funcionalidades e melhorias foram implementadas.
 |:--- |:--- |
 | Data de Início | 01/08/2024|
 | Data de Término| 08/08/2024 |
-| Total de Pontos | 79 |
+| Total de Pontos | 55 |
 | Duração | 7 dias |
 | Líder | [Emiliano Dias](https://github.com/emiliodl)|
 
@@ -203,7 +205,7 @@ Todas as funcionalidades e melhorias foram implementadas, inclusive com deploy.
 ### Problemas
 
 - Falha na sincronização de commits e issues
-- Alguns detalhes passaram despercebido e a equipe notou apenas no final da sprint
+- Alguns detalhes passaram despercebidos e a equipe notou apenas no final da sprint
 
 ### Ações
 

@@ -296,31 +296,31 @@ O padrão de projeto Facade foi implementado em todas as nossas páginas e funci
                 st.download_button('Download Conversa', download_str, file_name="conversation_history.txt")
 `
 
-`class GameReviewFacade:
-    def __init__(self):
-        self.jogos = DataLoader.load_games()
-        self.reviews = DataLoader.load_reviews()
-        self.sentiment_analyzer = SentimentAnalyzer()
+`class GameReviewFacade:`
+    `def __init__(self):`
+        `self.jogos = DataLoader.load_games()`
+        `self.reviews = DataLoader.load_reviews()`
+        `self.sentiment_analyzer = SentimentAnalyzer()`
 
-    def add_review(self, novo_review):
-        session.execute(reviews_table.insert().values(novo_review))
-        session.commit()
-        self.reviews = DataLoader.load_reviews()  # Recarregar as reviews do banco de dados
-        return self.reviews
+    `def add_review(self, novo_review):`
+        `session.execute(reviews_table.insert().values(novo_review))`
+        `session.commit()`
+        `self.reviews = DataLoader.load_reviews()  # Recarregar as reviews do banco de dados`
+        `return self.reviews`
 
-    def analyze_sentiment(self, comentario):
-        return self.sentiment_analyzer.analyze_sentiment(comentario)
+    `def analyze_sentiment(self, comentario):`
+        `return self.sentiment_analyzer.analyze_sentiment(comentario)`
 
-    def plot_avg_ratings(self):
-        return DataVisualizer.plot_avg_game_ratings_plotly(self.reviews, self.jogos)
+    `def plot_avg_ratings(self):`
+        `return DataVisualizer.plot_avg_game_ratings_plotly(self.reviews, self.jogos)`
 
-    def get_reviews_with_game_names(self):
-        reviews = self.reviews.copy()
-        reviews = reviews.merge(self.jogos[['id', 'title']], left_on='jogo_id', right_on='id', how='left')
-        reviews = reviews.drop(columns=['id_y'])
-        reviews = reviews.rename(columns={'id_x': 'id', 'title': 'jogo'})
-        return reviews
-`
+    `def get_reviews_with_game_names(self):`
+        `reviews = self.reviews.copy()`
+        `reviews = reviews.merge(self.jogos[['id', 'title']], left_on='jogo_id', right_on='id', how='left')`
+        `reviews = reviews.drop(columns=['id_y'])`
+        `reviews = reviews.rename(columns={'id_x': 'id', 'title': 'jogo'})`
+        `return reviews`
+
 
 
 ...

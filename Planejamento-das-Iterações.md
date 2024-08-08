@@ -50,22 +50,23 @@
 
 ### Planejado
 
-- ...
+Adicionar funcionalidade de login do usuário, conexão com banco de dados online, algoritmo de recomendação, funcionalidade de busca e filtro de jogos e página de reviews dos usuários.
 
 ### Implementado
 
-- ...
+Todas as funcionalidades foram implementadas.
 
 ## Sprint Retrospective
 
 ### Problemas
 
-- ...
+- Erros técnicos relacionados à criação de novas branches para cada nova issue
+- Falha no gerenciamento de tempo em tarefas 
 
 ### Ações
 
-- ...
-
+- Gerenciar melhor o tempo de modo que um desenvolvedor não fique preso em uma mesma tarefa 
+- Estudo técnico de funcionalidades nativas do Github e melhor planejamento a partir disso
 
 ***
 
@@ -117,6 +118,28 @@
 | Wladimir Gadelha | Executou com êxito a criação da funcionalidade do Journal e ajudou em bugs de algumas funcionalidades importantes. | 1 |
 | Emiliano Dias Sarmanho | Executou com êxito a criação da funcionalidade de Profile e integração de login com demais funcionalidades. | 1 |
 
+## Sprint Review
+
+### Planejado
+
+Adicionar funcionalidade para lista de desejos do usuário, ChatBot com GenAI para resolução de dúvidas do usuário, feature de análise de sentimento de reviews, Journal para divulgação de notícias do mundo dos jogos, página do perfil do usuário e integração do login com outras páginas. 
+
+### Implementado
+
+Todas as funcionalidades e melhorias foram implementadas.
+
+## Sprint Retrospective
+
+### Problemas
+
+- Falha na sincronização de commits e issues
+- Falha na priorização de certas funcionalidades e atividades
+
+### Ações
+
+- Melhorar o planejamento inicial da sprint (Priorização, principalmente)
+- Focar mais na sincronização entre commits e issues a fim de melhorar nosso processo interno
+
 ***
 
 # 3º Iteração
@@ -164,6 +187,28 @@
 | Luis Henrique Miranda |Executou com êxito a criação de testes e refactoring no chatbot.|1|  |  |
 | Wladimir Gadelha |Executou com êxito a criação de testes e refactoring nas funcionalidades de journal e busca/filtro.|1 ||  |  |
 | Emiliano Dias Sarmanho |Executou com êxito a criação de testes e refactoring nas funcionalidades de reviews e perfil.| 0.9 ||  |  |
+
+## Sprint Review
+
+### Planejado
+
+Adicionar funcionalidade para mostrar gráficos das reviews relacionados ao banco de dados online que contém todos os usuários plataforma, melhoria geral do código da aplicação, criação de testes unitários para cada funcionalideade, refactoring do código e, por fim, deploy da aplicação.
+
+### Implementado
+
+Todas as funcionalidades e melhorias foram implementadas, inclusive com deploy.
+
+## Sprint Retrospective
+
+### Problemas
+
+- Falha na sincronização de commits e issues
+- Alguns detalhes passaram despercebido e a equipe notou apenas no final da sprint
+
+### Ações
+
+- Melhorar comunicação da equipe
+- Focar mais na sincronização entre commits e issues a fim de melhorar nosso processo interno
 
 ***
 ...

@@ -220,8 +220,8 @@ Todas as funcionalidades e melhorias foram implementadas, inclusive com deploy.
 |:---|:---|:---|:---|
 | Kauã Sampaio de Farias | Executou com êxito a criação de testes para a página de wishlist.| #75 | https://github.com/ES2-UFPI/MyGameHub/commit/cfa2a1a722c74d5af239efd36d242f8bb6b5d659 |  | |
 | Luis Henrique Miranda | Executou com êxito a criação de testes para a página do chatbot com Gen AI e Login.| #59 | https://github.com/ES2-UFPI/MyGameHub/commit/83d02c4dfaa17939385455debef26a6505e1401b |  | |
-| Wladimir Gadelha | Executou com êxito a criação de testes na funcionalidade de busca/filtro.| #60 || https://github.com/ES2-UFPI/MyGameHub/commit/dbebf98b560bc367a166d6460f598cb22094a2b1 |  | |
-| Emiliano Dias Sarmanho | Executou com êxito a criação de testes nas funcionalidades de reviews e perfil.| #61 || https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf | https://github.com/ES2-UFPI/MyGameHub/commit/939be150a7aef43f95711d47b5aef8d571462964 | |
+| Wladimir Gadelha | Executou com êxito a criação de testes na funcionalidade de busca/filtro.| #60 | https://github.com/ES2-UFPI/MyGameHub/commit/dbebf98b560bc367a166d6460f598cb22094a2b1 |  | |
+| Emiliano Dias Sarmanho | Executou com êxito a criação de testes nas funcionalidades de reviews e perfil.| #61 | https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf | https://github.com/ES2-UFPI/MyGameHub/commit/939be150a7aef43f95711d47b5aef8d571462964 | |
 
 ## Indícios de Refactoring
 
@@ -229,8 +229,8 @@ Todas as funcionalidades e melhorias foram implementadas, inclusive com deploy.
 |:---|:---|:---|:---|
 | Kauã Sampaio de Farias | Executou com êxito o refactoring da página de wishlist.| #74 | https://github.com/ES2-UFPI/MyGameHub/commit/c07ba37c3404a4e8909f39ec3820c5522511300e |  | |
 | Luis Henrique Miranda | Executou com êxito o refactoring da página do chatbot com Gen AI.| #59 | https://github.com/ES2-UFPI/MyGameHub/commit/0c9ee9a5c991bfabc1039a3fb10e37520c289d1f |  | |
-| Wladimir Gadelha | Executou com êxito o refactoring da funcionalidade de busca/filtro.| #60 || https://github.com/ES2-UFPI/MyGameHub/commit/a4f9c9b2b36a7dc8a501bb452fc37b476fd2fe98 |  | |
-| Emiliano Dias Sarmanho | Executou com êxito o refactoring das funcionalidades de reviews e perfil.| #61 || https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf |  | |
+| Wladimir Gadelha | Executou com êxito o refactoring da funcionalidade de busca/filtro.| #60 | https://github.com/ES2-UFPI/MyGameHub/commit/a4f9c9b2b36a7dc8a501bb452fc37b476fd2fe98 |   |
+| Emiliano Dias Sarmanho | Executou com êxito o refactoring das funcionalidades de reviews e perfil.| #61 | https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf |  |
 
 ## Padrão de Projeto
 

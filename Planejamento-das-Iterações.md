@@ -246,8 +246,7 @@ O padrão de projeto Facade foi implementado em todas as nossas páginas e funci
 
 #### Exemplos no código
 
-`
-class Mario:
+`class Mario:
     """
     Classe do assistente virtual Mario do MyGameHub.
     
@@ -297,8 +296,7 @@ class Mario:
                 st.download_button('Download Conversa', download_str, file_name="conversation_history.txt")
 `
 
-`
-class GameReviewFacade:
+`class GameReviewFacade:
     def __init__(self):
         self.jogos = DataLoader.load_games()
         self.reviews = DataLoader.load_reviews()

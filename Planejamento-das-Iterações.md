@@ -213,4 +213,116 @@ Todas as funcionalidades e melhorias foram implementadas, inclusive com deploy.
 - Focar mais na sincronização entre commits e issues a fim de melhorar nosso processo interno
 
 ***
+
+## Indícios de Testes Unitários
+
+| Membro | Descrição | Issue | Commit
+|:---|:---|:---|:---|
+| Kauã Sampaio de Farias | Executou com êxito a criação de testes para a página de wishlist.| #75 | https://github.com/ES2-UFPI/MyGameHub/commit/cfa2a1a722c74d5af239efd36d242f8bb6b5d659 |  | |
+| Luis Henrique Miranda | Executou com êxito a criação de testes para a página do chatbot com Gen AI e Login.| #59 | https://github.com/ES2-UFPI/MyGameHub/commit/83d02c4dfaa17939385455debef26a6505e1401b |  | |
+| Wladimir Gadelha | Executou com êxito a criação de testes na funcionalidade de busca/filtro.| #60 || https://github.com/ES2-UFPI/MyGameHub/commit/dbebf98b560bc367a166d6460f598cb22094a2b1 |  | |
+| Emiliano Dias Sarmanho | Executou com êxito a criação de testes nas funcionalidades de reviews e perfil.| #61 || https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf | https://github.com/ES2-UFPI/MyGameHub/commit/939be150a7aef43f95711d47b5aef8d571462964 | |
+
+## Indícios de Refactoring
+
+| Membro | Descrição | Issue | Commit
+|:---|:---|:---|:---|
+| Kauã Sampaio de Farias | Executou com êxito o refactoring da página de wishlist.| #74 | https://github.com/ES2-UFPI/MyGameHub/commit/c07ba37c3404a4e8909f39ec3820c5522511300e |  | |
+| Luis Henrique Miranda | Executou com êxito o refactoring da página do chatbot com Gen AI.| #59 | https://github.com/ES2-UFPI/MyGameHub/commit/0c9ee9a5c991bfabc1039a3fb10e37520c289d1f |  | |
+| Wladimir Gadelha | Executou com êxito o refactoring da funcionalidade de busca/filtro.| #60 || https://github.com/ES2-UFPI/MyGameHub/commit/a4f9c9b2b36a7dc8a501bb452fc37b476fd2fe98 |  | |
+| Emiliano Dias Sarmanho | Executou com êxito o refactoring das funcionalidades de reviews e perfil.| #61 || https://github.com/ES2-UFPI/MyGameHub/commit/6950e4aaa29ebc90822666230df145537320c5cf |  | |
+
+## Padrão de Projeto
+
+### Sobre o Facade
+
+O principal objetivo de utilizar esse padrão é **simplificar** a interação com um sistema complexo de componentes, bibliotecas e frameworks que compõe, por exemplo, o nosso assistente virtual Mario. Ao encapsular a lógica intricada e as várias etapas necessárias para configurar e operar o assistente em uma única classe Mario, o padrão Facade oferece uma interface unificada e simplificada para os desenvolvedores. 
+
+Isso não apenas melhora a legibilidade e a manutenção do código, mas também isola os clientes das mudanças internas no sistema. Assim, o padrão Facade reduz o acoplamento entre os componentes internos e o cliente, facilitando futuras expansões e modificações no sistema sem impactar negativamente a interface de usuário.
+
+### Onde foi implementado
+
+O padrão de projeto Facade foi implementado em todas as nossas páginas e funcionalidades, incluindo, por exemplo, a página do nosso assistente virtual, wishlist, reviews e assim por diante.
+
+#### Exemplos no código
+
+`
+class Mario:
+    """
+    Classe do assistente virtual Mario do MyGameHub.
+    
+    Atributos:
+        model (ChatOpenAI): O modelo de linguagem usado para gerar respostas.
+        chain (object): A cadeia de recuperação de respostas.  
+    """
+    def __init__(self):
+        """Inicializando a instância do Mario, configurando o estado da sessão, o modelo e a cadeia de recuperação."""
+        self._initialize_session_state()
+        self.model = ChatOpenAI(temperature=0.2, model="gpt-4o")
+        self.chain = self._create_chain()
+
+    def _initialize_session_state(self):
+        """Inicializando o estado da sessão para armazenar o histórico da conversa."""
+        if 'chat_history' not in st.session_state:
+            st.session_state['chat_history'] = ChatMessageHistory()
+
+    def _create_chain(self):
+        """Criando a cadeia de processamento para o agente."""
+        prompt = ChatPromptTemplate.from_template(ai_prompt)
+        chain = prompt | self.model | StrOutputParser()
+        retrieval_chain = create_retrieval_chain(load_data(), chain)
+        return retrieval_chain
+
+    def get_response(self, user_input):
+        """Obtendo resposta do chatbot."""
+        st.session_state.chat_history.add_user_message(user_input)
+        response = self.chain.invoke({"input": user_input, "messages": st.session_state.chat_history.messages})
+        st.session_state.chat_history.add_ai_message(response["answer"])  
+        return response["answer"]
+
+    def display_chat_history(self):
+        """Exibindo o histórico da conversa para o usuário."""
+        download_str = []
+        with st.expander("Histórico da Conversa", expanded=True):
+            for message in reversed(st.session_state.chat_history.messages):
+                if isinstance(message, HumanMessage):
+                    st.info(f"**Você:** {message.content}", icon="🧐")
+                    download_str.append(f"Você: {message.content}")
+                elif isinstance(message, AIMessage):
+                    st.success(f"**Mario:** {message.content}", icon="🤖")
+                    download_str.append(f"Mario: {message.content}")
+
+            download_str = '\n'.join(download_str)
+            if download_str:
+                st.download_button('Download Conversa', download_str, file_name="conversation_history.txt")
+`
+
+`
+class GameReviewFacade:
+    def __init__(self):
+        self.jogos = DataLoader.load_games()
+        self.reviews = DataLoader.load_reviews()
+        self.sentiment_analyzer = SentimentAnalyzer()
+
+    def add_review(self, novo_review):
+        session.execute(reviews_table.insert().values(novo_review))
+        session.commit()
+        self.reviews = DataLoader.load_reviews()  # Recarregar as reviews do banco de dados
+        return self.reviews
+
+    def analyze_sentiment(self, comentario):
+        return self.sentiment_analyzer.analyze_sentiment(comentario)
+
+    def plot_avg_ratings(self):
+        return DataVisualizer.plot_avg_game_ratings_plotly(self.reviews, self.jogos)
+
+    def get_reviews_with_game_names(self):
+        reviews = self.reviews.copy()
+        reviews = reviews.merge(self.jogos[['id', 'title']], left_on='jogo_id', right_on='id', how='left')
+        reviews = reviews.drop(columns=['id_y'])
+        reviews = reviews.rename(columns={'id_x': 'id', 'title': 'jogo'})
+        return reviews
+`
+
+
 ...

@@ -320,6 +320,10 @@ O padrão de projeto Facade foi implementado em todas as nossas páginas e funci
         reviews = reviews.rename(columns={'id_x': 'id', 'title': 'jogo'})
         return reviews`
 
+### Deploy da Aplicação
 
+A aplicação foi implantada no serviço de Cloud do próprio Streamlit e os usuários já podem utilizá-la. 
+
+MyGameHub link: https://mygame-app.streamlit.app/
 
 ...
